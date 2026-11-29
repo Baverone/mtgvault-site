@@ -109,12 +109,48 @@ DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:vhhm85k3k76sspflhaekeu74vs@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270206T100000
+DTEND;TZID=Europe/Lisbon:20270206T150000
+SUMMARY:RCQ Standard - Magus
+LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
+ 010 Vila Nova de Famalicão
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:5beamsc9brpbue4f7lpha302rg@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20270207T093000
 DTEND;TZID=Europe/Lisbon:20270207T143000
 SUMMARY:RCQ Sealed Nauctis - Arena Porto
 LOCATION:Arena Porto\, R. de Santa Catarina 801\, 4000-454 Porto\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:7ilfir9g2rs7d20js2fcf0cpms@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270227T100000
+DTEND;TZID=Europe/Lisbon:20270227T150000
+SUMMARY:RCQ Standard - Magus
+LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
+ 010 Vila Nova de Famalicão
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:k6ml8quf7cnaat2n8gmtc0tmoo@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270306T100000
+DTEND;TZID=Europe/Lisbon:20270306T150000
+SUMMARY:RCQ Standard - Magus
+LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
+ 010 Vila Nova de Famalicão
 DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
