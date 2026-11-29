@@ -6,65 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Torneios MTG (Baverone)
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-UID:28uggmanns31t65r654h8eqv90@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261128T093000
-DTEND;TZID=Europe/Lisbon:20261128T143000
-SUMMARY:RCQ Standard - EndTurn
-LOCATION:End Turn\, Rua G Urbanizaçao dos\, R. Pinhais Bastos 49\, 4430-67
- 9 Avintes\, Portugal
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:36uh7v5gqe9brs0a2gakhianka@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261128T100000
-DTEND;TZID=Europe/Lisbon:20261128T150000
-SUMMARY:RCQ Standard - Magus
-LOCATION:Loja de Jogos - MAGUS\, Rua Mário Cesariny\, Urb\, Rua Quinta da 
- Maia 3375 Loja 2\, 4760-010 Vila Nova de Famalicão\, Portugal
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:g6qofpebr57e16ihl7595a5gs8@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261128T100000
-DTEND;TZID=Europe/Lisbon:20261128T150000
-SUMMARY:Road to Nationals Premodern - Versus Gamecenter
-LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
- 800-142 Lisboa
-DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
- .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
- 48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:25ejm3s7nebv3diu3qdksf1mt8@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261128T100000
-DTEND;TZID=Europe/Lisbon:20261128T150000
-SUMMARY:RCQ Standard - Lotus Valley
-LOCATION:Lotus Valley\, R. Cândido dos Reis\, 2630-233 Arruda dos Vinhos\,
-  Portugal
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:6ss86mvdfo5ea13i7g8almn9g8@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261128T140000
-DTEND;TZID=Europe/Lisbon:20261128T190000
-SUMMARY:RCQ Standard - Templar Games
-LOCATION:Templar Games\, R. Centro Republicano 151\, Tomar\, Portugal
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:2d92mr2lm7n4fqftk42gldsg1g@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20261129T093000
