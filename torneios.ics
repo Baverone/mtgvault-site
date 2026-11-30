@@ -178,6 +178,28 @@ DESCRIPTION:Regional Championship\nLido no calendário «Torneios MTG»\nFo
  asic.ics
 END:VEVENT
 BEGIN:VEVENT
+UID:cedh-ec-2027@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:cEDH European Championship Finals 2026/27
+LOCATION:Birmingham\, Reino Unido
+DESCRIPTION:cEDH\nHilton Birmingham Metropole\; 20/03/2027 09:00 GMT\nFonte
+ : https://topdeck.gg/event/european-championship-finals-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:rc-praga-2027@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Regional Championship Praga
+LOCATION:Praga\, Chéquia
+DESCRIPTION:Regional Championship\nPVA EXPO PRAHA\; lido no calendário «T
+ orneios MTG»\nFonte: https://calendar.google.com/calendar/ical/c1716b898c
+ 2fef32e8e52f3fdd25043448c3c0a48df006c81d767d0d50a78b85%40group.calendar.go
+ ogle.com/public/basic.ics
+END:VEVENT
+BEGIN:VEVENT
 UID:epm-2027-pt@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270515
