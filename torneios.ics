@@ -52,6 +52,18 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:4jccgc3ebm0k8bod4essvut3gv@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20261213T100000
+DTEND;TZID=Europe/Lisbon:20261213T150000
+SUMMARY:RCQ Standard - Versus Gamecenter
+LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
+ 800-142 Lisboa\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:vfsc3p30e1jeha9sbmdt19n5v4@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20270110T093000
@@ -73,6 +85,18 @@ LOCATION:Player's Spot\, Rua Prof. Joaquim Vicente França 85\, 2830-298 Ba
 DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:3mvfioksv3d79av5qvnv9j1s2p@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270117T100000
+DTEND;TZID=Europe/Lisbon:20270117T150000
+SUMMARY:RCQ Standard - Versus Gamecenter
+LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
+ 800-142 Lisboa\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:vfi4qppomv9880hfnvts2dsi50@mtg.baverone.com
@@ -109,6 +133,30 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:4e938rsr9r61o9vhpq6jib5eqj@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270207T100000
+DTEND;TZID=Europe/Lisbon:20270207T150000
+SUMMARY:RCQ Standard - Versus Gamecenter
+LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
+ 800-142 Lisboa\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:3cs8o6uqluaj6en25bbeueabu4@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270221T100000
+DTEND;TZID=Europe/Lisbon:20270221T150000
+SUMMARY:RCQ Standard - Versus Gamecenter
+LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
+ 800-142 Lisboa\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:7ilfir9g2rs7d20js2fcf0cpms@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20270227T100000
@@ -116,6 +164,18 @@ DTEND;TZID=Europe/Lisbon:20270227T150000
 SUMMARY:RCQ Standard - Magus
 LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
  010 Vila Nova de Famalicão
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:7u050gji07onldf96ldd3b62mv@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270228T100000
+DTEND;TZID=Europe/Lisbon:20270228T150000
+SUMMARY:RCQ Standard - Versus Gamecenter
+LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
+ 800-142 Lisboa\, Portugal
 DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
