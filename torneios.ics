@@ -17,18 +17,6 @@ DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:af2545bd7cb04f798199f076382426c6@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261212T100000
-DTEND;TZID=Europe/Lisbon:20261212T150000
-SUMMARY:RCQ Standard - Magus
-LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
- 010 Vila Nova de Famalicão
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:6142f65h8q2oarsokfnq9rcbkh@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T100000
@@ -39,6 +27,18 @@ LOCATION:Mercadia Games\, R. Cláudio Nunes Nº17A\, 1500-174 Lisboa\, Port
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:af2545bd7cb04f798199f076382426c6@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T100000
+DTEND;TZID=Europe/Lisbon:20261212T150000
+SUMMARY:RCQ Standard - Magus
+LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
+ 010 Vila Nova de Famalicão
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:9mndlc4a4045567p6q0qji953c@mtg.baverone.com
@@ -59,6 +59,17 @@ DTEND;TZID=Europe/Lisbon:20261213T150000
 SUMMARY:RCQ Standard - Versus Gamecenter
 LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
  800-142 Lisboa\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:knrrl3k10rhenamnetfji3no2g@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20261219T093000
+DTEND;TZID=Europe/Lisbon:20261219T143000
+SUMMARY:RCQ Standard - ZukaCards
+LOCATION:ZukaCards\, Parque das Hortas 516C\, 4810-025 Guimarães
 DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
