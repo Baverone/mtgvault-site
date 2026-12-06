@@ -6,18 +6,6 @@ METHOD:PUBLISH
 X-WR-CALNAME:Torneios MTG (Baverone)
 X-WR-TIMEZONE:Europe/Lisbon
 BEGIN:VEVENT
-UID:af2545bd7cb04f798199f076382426c6@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20261212T100000
-DTEND;TZID=Europe/Lisbon:20261212T150000
-SUMMARY:RCQ Standard - Magus
-LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
- 010 Vila Nova de Famalicão
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:6142f65h8q2oarsokfnq9rcbkh@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20261212T100000
@@ -28,6 +16,18 @@ LOCATION:Mercadia Games\, R. Cláudio Nunes Nº17A\, 1500-174 Lisboa\, Port
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:af2545bd7cb04f798199f076382426c6@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20261212T100000
+DTEND;TZID=Europe/Lisbon:20261212T150000
+SUMMARY:RCQ Standard - Magus
+LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
+ 010 Vila Nova de Famalicão
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:9mndlc4a4045567p6q0qji953c@mtg.baverone.com
