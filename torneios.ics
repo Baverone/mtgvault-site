@@ -226,17 +226,6 @@ DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:ew-2026@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261207
-SUMMARY:Eternal Weekend Europe 2026
-LOCATION:Lucca\, Itália
-DESCRIPTION:Legacy · Vintage · Pauper\nPaupergeddon sex 04/12–sáb 05/1
- 2 (2 dias) · Vintage Championship sex 04/12 · Legacy Championship sáb 0
- 5/12\nFonte: https://eternalweekendeu.4seasonstournaments.com/
-END:VEVENT
-BEGIN:VEVENT
 UID:rc-bilbao-2027@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270212
