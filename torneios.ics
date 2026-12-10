@@ -86,6 +86,18 @@ DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:nc59dldsso4q1eulr8vqpn18k8@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270116T093000
+DTEND;TZID=Europe/Lisbon:20270116T143000
+SUMMARY:RCQ Standard - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:3mvfioksv3d79av5qvnv9j1s2p@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20270117T100000
@@ -155,6 +167,18 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:904n6bo6e99tj7il2r50vn15m0@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270220T093000
+DTEND;TZID=Europe/Lisbon:20270220T143000
+SUMMARY:RCQ Sealed Nauctis - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:3cs8o6uqluaj6en25bbeueabu4@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20270221T100000
@@ -174,6 +198,18 @@ DTEND;TZID=Europe/Lisbon:20270227T150000
 SUMMARY:RCQ Standard - Magus
 LOCATION:Magus\, Rua Mário Cesariny\, Urb. Quinta da Maia\, Loja 2\, 4760-
  010 Vila Nova de Famalicão
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:lbp628pq5khosqq5cb7mf23emc@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270228T093000
+DTEND;TZID=Europe/Lisbon:20270228T143000
+SUMMARY:RCQ Standard - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
 DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
