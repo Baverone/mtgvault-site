@@ -74,6 +74,18 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:3cs8o6uqluaj6en25bbeueabu4@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270110T100000
+DTEND;TZID=Europe/Lisbon:20270110T150000
+SUMMARY:RCQ Standard - Versus Gamecenter
+LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
+ 800-142 Lisboa\, Portugal
+DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
+ e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
+ 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:pb8da20hu7s9vipvm6eibj438g@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270116
@@ -174,18 +186,6 @@ DTEND;TZID=Europe/Lisbon:20270220T143000
 SUMMARY:RCQ Sealed Nauctis - End Turn
 LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
  30-679 Avintes\, Vila Nova de Gaia
-DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
- e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
- 6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:3cs8o6uqluaj6en25bbeueabu4@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;TZID=Europe/Lisbon:20270221T100000
-DTEND;TZID=Europe/Lisbon:20270221T150000
-SUMMARY:RCQ Standard - Versus Gamecenter
-LOCATION:Versus Gamecenter Lisboa\, R. Conselheiro Lopo Vaz Lote C Lj A\, 1
- 800-142 Lisboa\, Portugal
 DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
