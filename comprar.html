@@ -1,0 +1,1462 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07080d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e1018'/%3E%3Cpath d='M14 46V18h7l11 14 11-14h7v28h-7V30l-11 13-11-13v16z' fill='%23f5c451'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<title>Comprar · mtgvault</title>
+<style>
+ :root{--bg:#07080d;--card:#12151f;--card2:#0e1018;--card3:#171b28;--sunken:#0a0d13;--ink:#eef0f6;--ink2:#c8cede;--muted:#949cb0;--dim:#838b9e;--line:#1d2130;--line2:#2c3243;--accent:#f5c451;--accent-ink:#0b0d14;--accent-soft:#2a2210;--accent-line:#5a4a1c;--info:#6f9bff;--info-soft:#131c31;--info-line:#25406b;--ok:#4fd08a;--ok-soft:#0f2a1c;--ok-line:#1e4a33;--warn-soft:#241a10;--warn-line:#6a4f2f;--warn-forte:#e2a15b;--bad:#ff9b8a;--bad-soft:#2a1618;--bad-line:#7a3030;--bad-ink:#f0d0c8;--bad-dim:#b08a86;--gold:#f5c451;--add:#4fd08a;--warn:#f0805a;--ob:#8ab0ff;--pt:#8ab0ff;--rem:#ff7b7b;--font:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;--font-hd:'Space Grotesk','Inter',system-ui,-apple-system,sans-serif;--maxw:1200px;--side:258px;--sticky:0px;--r:12px;--r2:16px;--sombra:0 10px 30px rgba(0,0,0,.35)}
+ html{-webkit-text-size-adjust:100%}
+
+ .nuc [hidden]{display:none!important}
+ .nuc h2.gt{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
+   margin:28px 0 10px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font-weight:700}
+ .nuc h2.gt small{text-transform:none;letter-spacing:0;color:var(--ink2);font:500 12.5px var(--font)}
+ .nuc h2.gt .val{margin-left:auto;color:var(--accent);font:700 14px var(--font-hd);letter-spacing:0}
+ .nuc h3.gs{font-size:13px;color:var(--ink2);margin:16px 0 8px;font-weight:600;
+   display:flex;align-items:baseline;gap:8px}
+ .nuc h3.gs small{color:var(--muted);font:500 12px var(--font)}
+ .nuc .vazio{margin:0}
+ .nuc a.lk{min-height:36px;display:inline-flex;align-items:center}
+
+ /* o valor */
+ .vcard{background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:16px 16px 12px}
+ .vlab{color:var(--muted);font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700}
+ .vlin{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+ .vbig{font:700 34px/1.15 var(--font-hd);color:var(--accent);font-variant-numeric:tabular-nums}
+ .vvar{font-size:13px;font-weight:600;color:var(--muted);white-space:nowrap}
+ .vvar.sobe{color:var(--ok)} .vvar.desce{color:var(--bad)}
+ .vpartes{color:var(--muted);font-size:13px;margin:2px 0 0;font-variant-numeric:tabular-nums}
+ .vnota{color:var(--dim);font-size:12px;margin:2px 0 10px}
+ .gseg{margin:2px 0 8px}
+ .gseg button{min-height:36px}
+ .graf svg{display:block;width:100%;height:140px;overflow:visible}
+ .graf .gl{fill:none;stroke:var(--accent);stroke-width:2.2;vector-effect:non-scaling-stroke;
+   stroke-linejoin:round;stroke-linecap:round}
+ .graf .ga{fill:var(--accent-soft);stroke:none;opacity:.9}
+ .gx{display:flex;justify-content:space-between;gap:8px;color:var(--dim);font-size:11px;
+   font-variant-numeric:tabular-nums;margin-top:4px}
+ .gvazio{color:var(--muted);font-size:13px;margin:6px 0 2px}
+
+ /* os mosaicos dos decks */
+ .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ @media (min-width:900px){ .tiles{grid-template-columns:repeat(4,minmax(0,1fr))} }
+ @media (min-width:1300px){ .tiles{grid-template-columns:repeat(5,minmax(0,1fr))} }
+ .tile{position:relative;display:block;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;
+   background:var(--card3);border:1px solid var(--line);color:var(--ink);text-decoration:none;isolation:isolate}
+ .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;
+   transition:transform .35s ease}
+ .tile:hover img{transform:scale(1.05)}
+ .tile:hover{border-color:var(--accent-line)}
+ .tile::before{content:"";position:absolute;inset:0;z-index:-1;
+   background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.82) 100%)}
+ .nuc h3.ft{font:700 15px var(--font-hd);color:var(--ink);margin:16px 0 8px}
+ .fcols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 10px;align-items:start}
+ @media (min-width:900px){ .fcols{grid-template-columns:repeat(4,minmax(0,1fr))} }
+ .fcols h3.ft{margin-top:6px}
+ .fcol{display:grid;gap:10px;align-content:start}
+ .fcol h3.ft{margin-bottom:-2px}
+ .tile.vaz{display:flex;align-items:center;justify-content:center;background:none;
+   border-style:dashed;color:var(--dim);font-size:12.5px}
+ .tile.vaz::before{display:none}
+ .tile .tc{position:absolute;right:7px;top:7px;font-size:10px;font-weight:700;padding:1px 7px;
+   border-radius:99px;border:1px solid}
+ .tile .tc.ok{background:var(--ok-soft);color:var(--ok);border-color:var(--ok-line)}
+ .tile .tc.aviso{background:var(--warn-soft);color:var(--warn-forte);border-color:var(--warn-line)}
+ .tile .tc+.tc{top:28px}
+ .tile .tx{position:absolute;left:9px;right:9px;bottom:10px}
+ .tile .tn{display:block;font:700 15px/1.2 var(--font-hd);text-shadow:0 1px 3px rgba(0,0,0,.9);
+   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .tile .tp{display:block;font-size:11.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+ .tile .tb{position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--line2)}
+ .tile .tb b{display:block;height:100%;background:var(--ok)}
+
+ /* a caixa Vender */
+ .vbox{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;
+   margin-top:24px;padding:14px 16px;border-radius:var(--r2);background:var(--ok-soft);
+   border:1px solid var(--ok-line);color:var(--ink);text-decoration:none}
+ .vbox:hover{border-color:var(--ok)}
+ .vbox span{font-weight:600}
+ .vbox small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+ .vbox b{color:var(--ok);font:700 22px var(--font-hd);font-variant-numeric:tabular-nums}
+
+ /* a página de um deck */
+ .volta{font-size:13px;margin-bottom:6px;text-decoration:none}
+ .dkh{display:flex;gap:12px;align-items:center;margin:4px 0 6px}
+ .dka{width:96px;height:70px;border-radius:9px;object-fit:cover;flex:none;background:var(--card3);
+   border:1px solid var(--line)}
+ span.dka{display:block}
+ .dkh h2{margin:0;font-size:23px;line-height:1.15}
+ .dks{color:var(--muted);font-size:12.5px;line-height:1.4}
+ .pbar{display:block;height:8px;background:var(--line2);border-radius:99px;overflow:hidden;margin:12px 0 6px}
+ .pbar b{display:block;height:100%;background:var(--ok);border-radius:99px}
+ .kpi{display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;font-size:13.5px;color:var(--ink2)}
+ .kpi b{color:var(--accent);font-variant-numeric:tabular-nums}
+ .kpi small{color:var(--dim)}
+ .ver{margin:10px 0 2px;font-size:12.5px;color:var(--ink2);line-height:1.5}
+ .ver b{color:var(--ink)}
+ .ent{color:var(--ok)} .sai{color:var(--rem)}
+ details.versoes{margin:2px 0 4px;font-size:12.5px}
+ details.versoes summary{cursor:pointer;color:var(--ob);min-height:36px;display:inline-flex;align-items:center}
+ details.versoes ol{list-style:none;margin:2px 0 6px;padding:8px 12px;background:var(--card2);
+   border:1px solid var(--line);border-radius:var(--r)}
+ details.versoes li{padding:5px 0;border-bottom:1px solid var(--line);color:var(--ink2)}
+ details.versoes li:last-child{border-bottom:0}
+ .avisov{display:flex;gap:8px;align-items:flex-start;background:var(--warn-soft);border:1px solid var(--warn-line);
+   color:var(--warn-forte);border-radius:var(--r);padding:8px 12px;font-size:13px;margin:10px 0}
+ .avisov small{display:block;color:var(--muted)}
+ .espera{margin-top:14px}
+ .espera b{display:block;color:var(--ink);font:700 16px var(--font-hd);margin-bottom:2px}
+ .mv{margin-top:18px;padding:11px 13px;border-radius:var(--r);background:var(--accent-soft);
+   border:1px solid var(--accent-line);color:var(--accent);font-size:13px;line-height:1.5}
+ .mv b{display:block}
+ .mv.ok{background:var(--ok-soft);border-color:var(--ok-line);color:var(--ok)}
+ .gsub{color:var(--dim);font-size:12px;margin:-4px 0 8px}
+ .wl{margin:12px 0 4px;padding:10px 13px;border-radius:var(--r);background:var(--card2);
+   border:1px solid var(--line);font-size:13px}
+ .wlh{display:flex;align-items:center;gap:4px 10px;flex-wrap:wrap}
+ .wlh small{color:var(--muted)}
+ .wlh .btn{margin-left:auto;min-height:40px}
+ .wls{color:var(--ink2);margin:4px 0 0;line-height:1.6}
+ .wls a{color:var(--ob)}
+ .wl summary{cursor:pointer;color:var(--ob);min-height:36px;display:inline-flex;align-items:center}
+ .mbl{list-style:none;margin:8px 0 2px;padding:0;columns:2 220px;column-gap:18px;line-height:1.7}
+ .mbl li{break-inside:avoid}
+ .mbl small{margin-left:4px}
+ .mbl small.ok{color:var(--ok)}
+ .wlt{margin:2px 0 4px;padding:8px 10px;background:var(--sunken);border-radius:var(--r);
+   font:12.5px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;color:var(--ink)}
+
+ /* as cartas */
+ .cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+ @media (min-width:600px){ .cg{grid-template-columns:repeat(5,minmax(0,1fr))} }
+ @media (min-width:900px){ .cg{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px} }
+ @media (min-width:1200px){ .cg{grid-template-columns:repeat(8,minmax(0,1fr))} }
+ .ct{position:relative;margin:0;aspect-ratio:146/204;border-radius:6%/4.3%;overflow:hidden;
+   background:var(--sunken);border:1px solid var(--line)}
+ .ct img{display:block;width:100%;height:100%;object-fit:cover}
+ .ct.falta img{filter:grayscale(1) brightness(.48)}
+ .ct.falta.parcial img{filter:grayscale(1) brightness(.75)}
+ .ct.semimg{background:var(--card3)}
+ .ct .nm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+   padding:6px;text-align:center;font-size:11px;color:var(--ink2);line-height:1.25}
+ .ct .q{position:absolute;top:4px;right:4px;z-index:2;text-decoration:none;font-size:11px;font-weight:700;
+   background:rgba(0,0,0,.74);color:var(--ink);padding:0 5px;border-radius:5px;line-height:1.5}
+ .ct .q small{font-size:8.5px;color:var(--muted)}
+ .ct .rod{position:absolute;left:3px;right:3px;bottom:3px;z-index:2;display:flex;flex-direction:column;gap:2px}
+ .ct .rod:empty{display:none}
+ .ct .onde{display:flex;align-items:center;justify-content:center;gap:2px;font-style:normal;font-size:9.5px;
+   font-weight:600;background:var(--info-soft);color:var(--ob);border:1px solid var(--info-line);border-radius:4px;
+   padding:1px 3px;line-height:1.2;text-align:center;overflow-wrap:anywhere}
+ .ct .onde svg.ico{width:11px;height:11px;flex:none}
+ .ct .onde.aqui{background:var(--ok-soft);color:var(--ok);border-color:var(--ok-line)}
+ .ct .onde.col{background:rgba(7,8,13,.88);color:var(--accent);border-color:rgba(245,196,81,.55)}
+ .ct .cn{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+   font-style:normal;font-size:10px;font-weight:600;line-height:1.25;text-align:center;
+   background:rgba(0,0,0,.74);color:var(--ink);border-radius:4px;padding:1px 3px;overflow-wrap:anywhere}
+ .ct em{display:block;font-style:normal;font-size:10px;
+   text-align:center;background:var(--bad-soft);color:var(--bad-ink);border:1px solid var(--bad-line);
+   border-radius:4px;line-height:1.3;padding:1px 2px}
+ .ct em b,.ct em span{white-space:nowrap}
+ .ct em b{color:var(--bad);font-weight:700}
+ .ct.validada{border-color:var(--ok-line)}
+ .ct .cam{position:absolute;top:4px;left:4px;z-index:2;display:flex;align-items:center;justify-content:center;
+   width:18px;height:18px;border-radius:5px;background:rgba(0,0,0,.74);color:var(--ok)}
+ .ct .cam svg.ico{width:12px;height:12px}
+ .ct.foil::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;mix-blend-mode:screen;
+   background:linear-gradient(115deg,rgba(255,255,255,0) 28%,rgba(255,255,255,.30) 44%,
+   rgba(170,210,255,.22) 52%,rgba(255,220,170,.16) 58%,rgba(255,255,255,0) 72%)}
+
+ /* Vender */
+ .vtot{display:flex;justify-content:space-between;align-items:center;gap:6px 12px;flex-wrap:wrap;
+   padding:14px 16px;border-radius:var(--r2);background:var(--ok-soft);border:1px solid var(--ok-line)}
+ .vtot span{font-weight:600}
+ .vtot small{display:block;color:var(--muted);font-weight:500;font-size:12px}
+ .vtot b{color:var(--ok);font:700 26px var(--font-hd);font-variant-numeric:tabular-nums}
+ ul.vls{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
+ li.vl{display:grid;grid-template-columns:42px minmax(0,1fr) auto;gap:10px;align-items:center;
+   padding:8px 12px;border-bottom:1px solid var(--line)}
+ li.vl:last-child{border-bottom:0}
+ li.vl img,li.vl .vsem{width:42px;height:59px;border-radius:3px;object-fit:cover;display:block;background:var(--sunken)}
+ .vi b{display:block;font-size:14px;line-height:1.3;overflow-wrap:anywhere}
+ .vi small{color:var(--dim);font-size:11.5px}
+ .vn{text-align:right;font-variant-numeric:tabular-nums;font-size:12px;white-space:nowrap;color:var(--muted)}
+ .vn b{display:block;color:var(--ink);font-size:14px}
+ .vn .sp{color:var(--bad)}
+ .vn .visto{display:block;color:var(--dim);font-size:11px}
+
+ /* as coleções: o mosaico leva quatro linhas; a variação quebra se for preciso */
+ .tile .sv0{color:var(--ink2)}
+ .cg.ccg{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 6px}
+ @media (min-width:600px){ .cg.ccg{grid-template-columns:repeat(4,minmax(0,1fr))} }
+ @media (min-width:900px){ .cg.ccg{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px 8px} }
+ @media (min-width:1200px){ .cg.ccg{grid-template-columns:repeat(6,minmax(0,1fr))} }
+ .cc{min-width:0}
+ .ci{display:flex;flex-direction:column;gap:3px;padding:5px 1px 0;font-size:11px;line-height:1.3;color:var(--ink2)}
+ .ci .cp{font:700 13px var(--font-hd);color:var(--ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+ .ci small{color:var(--dim);font-size:10.5px}
+ .ci .cv{font-variant-numeric:tabular-nums}
+ .ci .cj{display:flex;flex-wrap:wrap;gap:3px}
+ .sv.sobe{color:var(--ok)} .sv.desce{color:var(--bad)} .sv0{color:var(--dim)}
+ .jg{font-style:normal;font-size:10px;font-weight:600;line-height:1.3;padding:0 4px;border-radius:4px;
+   background:var(--info-soft);color:var(--ob);border:1px solid var(--info-line);overflow-wrap:anywhere}
+ .jg.mais{background:none;color:var(--muted);border-color:var(--line2)}
+ .vd{font-style:normal;font-size:10px;font-weight:700;line-height:1.3;padding:0 4px;border-radius:4px;
+   background:var(--warn-soft);color:var(--warn-forte);border:1px solid var(--warn-line)}
+
+ /* A subir */
+ table.sub{width:100%;border-collapse:collapse;font-size:13px}
+ table.sub th{text-align:right;color:var(--muted);font-size:11px;text-transform:uppercase;
+   letter-spacing:.06em;font-weight:700;padding:6px 6px;border-bottom:1px solid var(--line2)}
+ table.sub th:first-child{text-align:left}
+ table.sub td{padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+ table.sub td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+ table.sub .sn{display:flex;gap:8px;align-items:center;min-width:0}
+ table.sub .sn img{width:34px;height:48px;border-radius:3px;object-fit:cover;flex:none;background:var(--sunken)}
+ table.sub .sn b{display:block;font-size:13.5px;line-height:1.25;overflow-wrap:anywhere}
+ table.sub .sn small{display:block;color:var(--dim);font-size:11px;line-height:1.3}
+
+.cpd{display:grid;gap:10px;margin:0 0 22px}
+.cpd .wl{margin:0}
+.cpd .wlh a{font-weight:600;color:var(--ink)}
+.ordem{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 12px}
+.ordem .btn[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.gset{margin:0 0 14px}
+.gset h3{font:600 15px/1.3 var(--font-hd);margin:0 0 6px}
+.gset ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+.gset li{overflow-wrap:anywhere}
+.gset li small{color:var(--muted)}
+
+
+ *{box-sizing:border-box}
+ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 var(--font);
+   -webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+ h1,h2,h3,h4,.fonte-hd{font-family:var(--font-hd);letter-spacing:-.01em}
+ a{color:var(--accent);text-underline-offset:2px}
+ img,svg,video,canvas,table,pre{max-width:100%}
+ :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+ .salta{position:absolute;left:-9999px;top:0;z-index:99;background:var(--accent);
+   color:var(--accent-ink);padding:10px 16px;border-radius:0 0 10px 0;font-weight:700}
+ .salta:focus{left:0}
+
+ /* OS ÍCONES (2.ª passagem, 2026-09-24). Um só conjunto, `currentColor`: o
+    ícone acende com o rótulo quando o item da barra fica activo, o que um emoji
+    — desenhado pelo sistema, com cor própria — nunca fez. */
+ svg.ico{display:inline-block;flex:none;width:18px;height:18px;fill:none;
+   stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;
+   vertical-align:-.16em}
+ svg.i14{width:14px;height:14px} svg.i15{width:15px;height:15px}
+ svg.i16{width:16px;height:16px} svg.i17{width:17px;height:17px}
+ svg.i21{width:21px;height:21px} svg.i24{width:24px;height:24px}
+ .ic>svg.ico{display:block;vertical-align:baseline}
+ h1 svg.ico,h2 svg.ico,h3 svg.ico,h4 svg.ico,summary svg.ico{
+   width:1em;height:1em;vertical-align:-.12em;margin-right:.14em;opacity:.85}
+
+ /* ------------------------------------------------------------- estrutura */
+ .shell{display:flex;min-height:100vh;align-items:stretch}
+ .mainc{flex:1 1 auto;min-width:0;display:flex;flex-direction:column}
+ main{flex:1 0 auto}
+ .wrap,.pghin{width:100%;max-width:var(--maxw);margin-inline:auto;
+   padding-inline:clamp(14px,2.6vw,30px)}
+ .wrap{padding-block:22px 72px}
+ /* A coleção vazia, dita uma vez antes do 0 (`paginas.com_aviso_colecao`). */
+ .cvazia{margin:0 0 16px;padding:11px 14px;border-radius:var(--r);background:var(--info-soft);border:1px solid var(--info-line);color:var(--ink);font-size:13.5px;line-height:1.5}
+
+ /* --------------------------------------------------------- barra lateral */
+ .side{flex:0 0 var(--side);width:var(--side);background:var(--card2);
+   border-right:1px solid var(--line);position:sticky;top:0;align-self:flex-start;
+   height:100vh;overflow-y:auto;overscroll-behavior:contain;
+   scrollbar-width:thin;display:flex;flex-direction:column;z-index:40}
+ .sidetop{padding:18px 16px 12px;border-bottom:1px solid var(--line)}
+ .casa{display:inline-flex;align-items:center;gap:6px;color:var(--muted);
+   font-size:11.5px;font-weight:600;text-decoration:none;padding:3px 0}
+ .casa:hover{color:var(--accent)}
+ .marca{display:flex;align-items:center;gap:9px;margin-top:8px;color:var(--ink);
+   text-decoration:none}
+ .marca .mk{width:30px;height:30px;flex:none;border-radius:9px;display:grid;
+   place-items:center;background:linear-gradient(145deg,var(--accent),#c89a2c);
+   color:var(--accent-ink);font-weight:800;font-size:15px;font-family:var(--font-hd)}
+ .marca b{font-family:var(--font-hd);font-size:16.5px;font-weight:700;letter-spacing:-.02em}
+ .marca small{display:block;color:var(--dim);font-size:10.5px;font-weight:600;
+   letter-spacing:.09em;text-transform:uppercase;line-height:1.3}
+ .sidenav{padding:10px 10px 22px;flex:1 0 auto}
+ .sgrp{margin-top:14px}
+ .sgrp:first-child{margin-top:2px}
+ .sgh{padding:6px 10px 5px;font-size:10px;font-weight:700;letter-spacing:.11em;
+   text-transform:uppercase;color:var(--dim)}
+ .sli{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:10px;
+   color:var(--ink2);text-decoration:none;font-size:13.5px;font-weight:600;
+   line-height:1.25;min-height:38px;transition:background .12s,color .12s}
+ .sli .ic{flex:none;width:19px;display:flex;align-items:center;justify-content:center;
+   color:var(--muted)}
+ .sli .tx{min-width:0}
+ .sli .tx small{display:block;color:var(--dim);font-size:11px;font-weight:500;
+   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .sli:hover{background:var(--card);color:var(--ink)}
+ .sli:hover .ic{color:var(--ink2)}
+ .sli.cur{background:var(--accent-soft);color:var(--accent);
+   box-shadow:inset 2px 0 0 var(--accent)}
+ .sli.cur .ic{color:var(--accent)}
+ .sli.cur .tx small{color:#b9a066}
+ .sli.sub{min-height:32px;padding:5px 10px 5px 14px;font-size:12.5px;
+   font-weight:500;color:var(--muted)}
+ .sli.sub .ic{width:16px}
+ .sli.sub:hover{color:var(--ink)}
+ .sli.sub.cur{color:var(--accent);background:var(--accent-soft)}
+ .sidept{padding:12px 16px 18px;border-top:1px solid var(--line);color:var(--dim);
+   font-size:11px;line-height:1.5}
+ .sidept a{color:var(--muted);text-decoration:none} .sidept a:hover{color:var(--accent)}
+
+ /* ------------------------------------------------- barra de topo (móvel) */
+ .topbar{display:none;position:sticky;top:0;z-index:35;align-items:center;gap:10px;
+   padding:9px clamp(10px,3vw,16px);background:rgba(7,8,13,.94);
+   backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+ .menub{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:6px 12px;
+   border-radius:10px;border:1px solid var(--line2);background:var(--card);
+   color:var(--ink);font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+ .menub:hover{border-color:var(--accent)}
+ .tbt{font-family:var(--font-hd);font-weight:700;font-size:15px;min-width:0;
+   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .tbed{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:6px;
+   min-height:40px;padding:6px 12px;border-radius:10px;border:1px solid var(--line2);
+   background:var(--card);color:var(--accent);font-size:13px;font-weight:700;
+   text-decoration:none}
+ .casa.paraeditar{display:flex;margin-top:4px}
+ .veu{position:fixed;inset:0;background:rgba(3,4,8,.62);z-index:38;border:0}
+
+ /* --------------------------------------------------- cabeçalho da página */
+ .pgh{border-bottom:1px solid var(--line);
+   background:radial-gradient(900px 260px at 12% -60%,rgba(245,196,81,.10),transparent 70%),
+              var(--card2)}
+ .pgh .pghin{padding-block:20px 18px}
+ .crumbs{font-size:11.5px;color:var(--dim);display:flex;flex-wrap:wrap;gap:5px;
+   align-items:center;margin-bottom:7px}
+ .crumbs a{color:var(--muted);text-decoration:none} .crumbs a:hover{color:var(--accent)}
+ .crumbs b{color:var(--ink2);font-weight:600}
+ .crumbs i{font-style:normal;color:var(--line2)}
+ .pgtop{display:flex;align-items:flex-start;gap:16px;flex-wrap:wrap}
+ .pgtit{min-width:0;flex:1 1 320px}
+ h1.pgt{margin:0;font-size:clamp(21px,2.6vw,27px);font-weight:700;letter-spacing:-.025em}
+ .pgsub{margin:5px 0 0;color:var(--muted);font-size:13px;line-height:1.55;max-width:78ch}
+ .pgsub b{color:var(--ink2)} .pgsub a{color:var(--accent)}
+ .pgacts{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-left:auto}
+
+ /* ----------------------------------------------- componentes partilhados */
+ .seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:12px;
+   background:var(--card2);border:1px solid var(--line)}
+ .seg button,.seg a{appearance:none;border:0;background:transparent;color:var(--muted);
+   font:inherit;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:9px;
+   cursor:pointer;min-height:36px;text-decoration:none;white-space:nowrap}
+ .seg button:hover,.seg a:hover{color:var(--ink);background:var(--card)}
+ .seg button.on,.seg a.on,.seg button[aria-selected="true"]{
+   background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent-line)}
+ .btn{font:inherit;font-size:12.5px;font-weight:700;padding:8px 14px;border-radius:10px;
+   border:1px solid var(--line2);background:var(--card);color:var(--ink2);cursor:pointer;
+   min-height:38px;transition:.12s;text-decoration:none;display:inline-flex;
+   align-items:center;gap:6px;justify-content:center}
+ .btn:hover{border-color:var(--accent);color:var(--ink)}
+ .btn.pri{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+ .btn.pri:hover{background:#ffd671;color:var(--accent-ink)}
+ .btn.on{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent)}
+ .btn.sm{min-height:32px;padding:5px 11px;font-size:12px;border-radius:9px}
+ .btn[disabled]{opacity:.5;cursor:default}
+ .chip{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;
+   padding:3px 10px;border-radius:999px;background:var(--card3);color:var(--muted);
+   border:1px solid var(--line)}
+ .chip.ok{background:#0f2a1c;color:var(--add);border-color:#1e4a33}
+ .chip.gold{background:var(--accent-soft);color:var(--accent);border-color:var(--accent-line)}
+ .chip.info{background:var(--info-soft);color:var(--ob);border-color:#25406b}
+ /* 2026-10-05: o chip de AVISO. Vive aqui porque os chips são da casca — havia
+    `ok`, `gold` e `info`, e o quarto escrito na página era o quinto conjunto de
+    chips do site. Usa-o a lista de faltas para o segundo total (o preço da
+    impressão que a caixa aceita). */
+ .chip.warn{background:var(--warn-soft);color:var(--warn);border-color:var(--warn-line)}
+ .vazio{color:var(--muted);font-size:13px;background:var(--card2);
+   border:1px dashed var(--line2);border-radius:var(--r);padding:16px 18px}
+ .vazio code{background:var(--bg);padding:1px 5px;border-radius:5px;font-size:12px}
+ .pgft{border-top:1px solid var(--line);background:var(--card2);color:var(--dim);
+   font-size:12px;line-height:1.65}
+ .pgft .pghin{padding-block:18px 30px}
+ .pgft b{color:var(--muted)} .pgft a{color:var(--muted)}
+ .pgft code{background:var(--bg);padding:1px 5px;border-radius:5px}
+ /* «COMO LER ESTA PÁGINA» (2.ª passagem, 2026-09-24). O rodapé da Deckboxes eram
+    dezoito linhas de explicação abertas no fim de todas as vistas — texto que se
+    lê UMA vez e depois é só distância até ao fim da página. Fechado por
+    omissão, com o `<summary>` a dizer que está lá. */
+ .pgft details.comoler>summary{cursor:pointer;list-style:none;display:inline-flex;
+   align-items:center;gap:7px;color:var(--muted);font-weight:700;font-size:12.5px;
+   padding:7px 12px;border:1px solid var(--line2);border-radius:10px;
+   background:var(--card);min-height:36px}
+ .pgft details.comoler>summary::-webkit-details-marker{display:none}
+ .pgft details.comoler>summary:hover{border-color:var(--accent);color:var(--ink2)}
+ .pgft details.comoler>summary svg.ico{opacity:.9;margin:0}
+ .pgft details.comoler[open]>summary{margin-bottom:12px}
+ .pgft details.comoler .cltx{max-width:92ch}
+
+ /* ÍNDICE VERTICAL: a alternativa às filas de botões que corriam para o lado.
+    Em ecrã largo fica numa coluna à esquerda do conteúdo; no telemóvel vira um
+    `<select>` (é o `vindexHTML` do `deckboxes.js` que o desenha). */
+ /* 216 px e não 238 (2.ª passagem, 2026-09-24): o índice deixou de repetir as
+    vistas que já estão na barra lateral e ficou só com os NOMES das caixas —
+    cabem em menos, e o que sobra é largura para o conteúdo. */
+ .comidx{display:grid;grid-template-columns:216px minmax(0,1fr);gap:20px;
+   align-items:start}
+ .vidx{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow-y:auto;
+   scrollbar-width:thin;background:var(--card2);border:1px solid var(--line);
+   border-radius:var(--r2);padding:8px}
+ .vidx .vgh{padding:9px 10px 5px;font-size:10px;font-weight:700;letter-spacing:.11em;
+   text-transform:uppercase;color:var(--dim)}
+ .vidx button,.vidx a{display:flex;width:100%;text-align:left;gap:8px;align-items:center;
+   appearance:none;border:0;background:transparent;color:var(--ink2);font:inherit;
+   font-size:13px;font-weight:600;padding:7px 10px;border-radius:9px;cursor:pointer;
+   min-height:36px;text-decoration:none;line-height:1.25}
+ .vidx button:hover,.vidx a:hover{background:var(--card);color:var(--ink)}
+ .vidx button.on,.vidx a.on{background:var(--accent-soft);color:var(--accent);
+   box-shadow:inset 2px 0 0 var(--accent)}
+ .vidx .vtx{min-width:0;flex:1}
+ .vidx .vtx small{display:block;font-size:11px;font-weight:500;color:var(--dim);
+   overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+ .vidx button.on .vtx small{color:#b9a066}
+ .vidx .ic{flex:none;width:18px;display:flex;align-items:center;justify-content:center;
+   color:var(--muted);font-size:13px}
+ .vidx button.on .ic,.vidx a.on .ic{color:var(--accent)}
+ .vidxsel{display:none;margin:0 0 12px}
+ .vidxsel .vlbl{display:block;font-size:10px;font-weight:700;letter-spacing:.11em;
+   text-transform:uppercase;color:var(--dim);margin-bottom:5px}
+ .selc,select.selc{background:var(--card);color:var(--ink);border:1px solid var(--line2);
+   border-radius:10px;font:inherit;font-size:13px;font-weight:600;padding:9px 12px;
+   min-height:40px;width:100%;max-width:100%;cursor:pointer}
+
+ /* ------------------------------------------------------------ telemóvel */
+ @media (max-width:899px){
+   :root{--sticky:57px}
+   .topbar{display:flex}
+   .side{position:fixed;inset:0 auto 0 0;transform:translateX(-102%);
+     transition:transform .18s ease;box-shadow:var(--sombra);width:min(86vw,var(--side))}
+   body.menu-on .side{transform:none}
+   body:not(.menu-on) .veu{display:none}
+   body.menu-on{overflow:hidden}
+   .comidx{grid-template-columns:minmax(0,1fr);gap:12px}
+   .vidx{display:none}
+   .vidxsel{display:block}
+   .pgh .pghin{padding-block:16px 14px}
+   .wrap{padding-block:16px 60px}
+   .pgacts{margin-left:0;width:100%}
+   /* ALVOS DE TOQUE (a decisão de 2026-09-18, que só valia para a Deckboxes e
+      só a 640 px: *"ele vai estar à frente da estante com o telemóvel"*).
+      Passou para a casca e para os 900 px — o `.cpbtn` de 11 px do Metagame
+      era um alvo de 22 px numa página que ele abre no telemóvel tal como a
+      outra. */
+   .btn,.cpbtn,.seg button,.seg a,.selc,select.selc,button.cp{min-height:40px}
+   .btn.sm{min-height:36px}
+   .sli.sub{min-height:38px}
+   .casa{min-height:32px}
+   /* O selector de edição da Cobertura fica nos 34 px, e não nos 40: são 199
+      numa página só, e levá-los a 40 acrescentava ~1 600 px de altura a uma
+      lista que já é longa. É um compromisso assumido, não um esquecimento. */
+   select.pick{min-height:34px}
+ }
+ @media (min-width:900px){ .veu{display:none} }
+ @media print{
+   .side,.topbar,.veu,.salta,.pgacts,.pgft{display:none!important}
+   .shell{display:block} body{background:#fff;color:#000}
+ }
+
+</style></head><body data-por-foto="1"><a class="salta" href="#conteudo">Saltar para o conteúdo</a><div class="shell"><aside class="side" id="side" tabindex="-1" aria-label="Navegação do site"><div class="sidetop"><a class="casa" href="https://baverone.com">← baverone.com</a><a class="casa paraeditar" href="https://editar-mtg.baverone.com/"><svg class="ico" style="width:13px;height:13px" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg> Modo de edição</a><a class="marca" href="index.html"><span class="mk" aria-hidden="true">M</span><span><b>mtgvault</b><small>coleção do Prime</small></span></a></div><nav class="sidenav"><div class="sgrp"><div class="sgh">MTG</div><a class="sli" href="index.html"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5 12 2l9 7.5V20a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12.5h6V22"/></svg></span><span class="tx">Painel<small>os decks de hoje</small></span></a><a class="sli" href="deck.html"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.2 3.2h7.2v7.2H3.2z"/><path d="M13.6 3.2h7.2v7.2h-7.2z"/><path d="M13.6 13.6h7.2v7.2h-7.2z"/><path d="M3.2 13.6h7.2v7.2H3.2z"/></svg></span><span class="tx">Decks<small>carta a carta</small></span></a><a class="sli" href="colecoes.html"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3.5h5.5a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"/><path d="M22 3.5h-5.5a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3H22z"/></svg></span><span class="tx">Coleção<small>o que guardas</small></span></a><a class="sli cur" href="comprar.html" aria-current="page"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9.5" cy="20.5" r="1.3"/><circle cx="19" cy="20.5" r="1.3"/><path d="M1.5 2h3.3l2.5 12.2a1.9 1.9 0 0 0 1.9 1.5h9.2a1.9 1.9 0 0 0 1.9-1.5L22.2 6H6.2"/></svg></span><span class="tx">Comprar<small>o que falta aos decks</small></span></a><a class="sli" href="torneios.html"><span class="ic"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="2"/><path d="M16 2.5v4"/><path d="M8 2.5v4"/><path d="M3 10h18"/></svg></span><span class="tx">Torneios<small>perto de ti e na Europa</small></span></a></div></nav><div class="sidept">Atualiza sozinho todos os dias</div></aside><button class="veu" id="veu" type="button" aria-label="Fechar o menu"></button><div class="mainc"><header class="topbar"><button class="menub" id="menub" type="button" aria-expanded="false" aria-controls="side"><svg class="ico i17" viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12h17"/><path d="M3.5 6h17"/><path d="M3.5 18h17"/></svg><span>Menu</span></button><span class="tbt">Comprar</span><a class="paraeditar tbed" href="https://editar-mtg.baverone.com/"><svg class="ico i15" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5z"/></svg><span>Editar</span></a></header><div class="pgh"><div class="pghin"><nav class="crumbs" aria-label="Migalhas"><a href="index.html">Painel</a><i>›</i><span>MTG</span><i>›</i><b>Comprar</b></nav><div class="pgtop"><div class="pgtit"><h1 class="pgt">Comprar</h1><p class="pgsub">O que falta aos decks: deck a deck, e tudo junto por edição.</p></div></div></div></div><main id="conteudo" tabindex="-1"><div class="wrap nuc"><h2 class="gt">Por deck</h2><div class="cpd"><div class="wl"><div class="wlh"><a href="deck.html#modern_izzet_affinity">Izzet Affinity</a><small>Modern · 55 cartas em falta</small><button type="button" class="btn" data-copiar="cp-modern_izzet_affinity">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-modern_izzet_affinity">4 Pinnacle Emissary
+4 Tormod&#x27;s Crypt
+4 Fiery Islet
+3 Claws of Gix
+3 Metallic Rebuke
+4 Spirebluff Canal
+2 Shivan Reef
+4 Engineered Explosives
+1 Shadowspear
+4 Weapons Manufacturing
+2 Welding Jar
+4 Kappa Cannoneer
+2 Preordain
+1 Salvage Titan
+2 Consign to Memory
+1 Damping Sphere
+1 Whipflare
+1 Swan Song
+1 Mystical Dispute
+3 Galvanic Blast
+1 Disruptor Flute
+1 Shattering Spree
+2 Blood Moon
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#modern_cutter_affinity">Cutter Affinity</a><small>Modern · 47 cartas em falta</small><button type="button" class="btn" data-copiar="cp-modern_cutter_affinity">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-modern_cutter_affinity">1 Aether Spellbomb
+4 Anthropological Mission
+4 Boomerang Basics
+2 Cori-Steel Cutter
+1 Fiery Islet
+3 Metallic Rebuke
+4 Mox Amber
+1 Otawara, Soaring City
+1 Sink into Stupor // Soporific Springs
+4 Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar
+1 Temporal Trespass
+1 Thundering Falls
+2 Tormod&#x27;s Crypt
+2 Unholy Heat
+2 Vivi Ornitier
+4 Consign to Memory
+1 Engineered Explosives
+2 Flame of Anor
+2 Harbinger of the Seas
+2 Pyroclasm
+1 Strix Serenade
+2 Force of Negation
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#modern_oswald_affinity">Oswald Affinity</a><small>Modern · 41 cartas em falta</small><button type="button" class="btn" data-copiar="cp-modern_oswald_affinity">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-modern_oswald_affinity">1 Grinding Station
+4 Metallic Rebuke
+1 Minamo, School at Water&#x27;s Edge
+3 Mox Amber
+4 Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar
+1 Otawara, Soaring City
+1 Meticulous Archive
+1 Haywire Mite
+1 Tormod&#x27;s Crypt
+1 Disruptor Flute
+3 Oswald Fiddlebender
+3 Portable Hole
+2 Anthropological Mission
+2 Teferi, Time Raveler
+4 Consign to Memory
+1 Vexing Bauble
+1 Test of Talents
+2 Force of Negation
+1 Shadowspear
+3 Prismatic Ending
+1 Soul-Guide Lantern
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#legacy_welder_cam">Welder Cam</a><small>Legacy · 30 cartas em falta</small><button type="button" class="btn" data-copiar="cp-legacy_welder_cam">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-legacy_welder_cam">3 Kappa Cannoneer
+4 Lotus Petal
+1 Sewer-veillance Cam
+3 Melded Moxite
+2 Lion&#x27;s Eye Diamond
+1 Pyrite Spellbomb
+3 Arena of Glory
+2 Seat of the Synod
+3 Flusterstorm
+2 Disruptor Flute
+1 Abrade
+1 Boomerang Basics
+1 Haywire Mite
+1 Lost in the Maze
+1 Tormod&#x27;s Crypt
+1 Torpor Orb
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#premodern_replenish">UW Replenish</a><small>Premodern · 12 cartas em falta</small><button type="button" class="btn" data-copiar="cp-premodern_replenish">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-premodern_replenish">1 Swords to Plowshares
+1 Skycloud Expanse
+1 Abeyance
+1 Exalted Angel
+2 Hydroblast
+2 Meddling Mage
+1 Orim&#x27;s Chant
+1 Seal of Cleansing
+2 Tsabo&#x27;s Web
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#premodern_enchantress">Enchantress</a><small>Premodern · 39 cartas em falta</small><button type="button" class="btn" data-copiar="cp-premodern_enchantress">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-premodern_enchantress">1 Enchantress&#x27;s Presence
+1 Opalescence
+2 Parallax Wave
+2 Solitary Confinement
+4 Wild Growth
+3 Brushland
+4 Swords to Plowshares
+3 Seal of Cleansing
+4 Sterling Grove
+3 Replenish
+1 Abeyance
+1 Exploration
+2 Argothian Enchantress
+2 Tormod&#x27;s Crypt
+1 Aura of Silence
+1 Sacred Ground
+1 Karmic Justice
+1 Shield Sphere
+1 Ray of Revelation
+1 Gaea&#x27;s Blessing
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#premodern_feb">Full English Breakfast</a><small>Premodern · 66 cartas em falta</small><button type="button" class="btn" data-copiar="cp-premodern_feb">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-premodern_feb">1 Akroma, Angel of Wrath
+1 Animate Dead
+1 Auramancer
+1 Battlefield Scrounger
+4 Birds of Paradise
+4 Cabal Therapy
+4 City of Brass
+2 Eladamri&#x27;s Vineyard
+2 Elvish Spirit Guide
+1 Enlightened Tutor
+4 Gemstone Mine
+1 Ghitu Slinger
+4 Hermit Druid
+1 Karmic Guide
+1 Krosan Reclamation
+4 Llanowar Wastes
+1 Monk Realist
+1 Palinchron
+1 Phyrexian Devourer
+2 Pyroclasm
+1 Ray of Revelation
+3 Reflecting Pool
+1 Squee, Goblin Nabob
+1 Swords to Plowshares
+1 Treva&#x27;s Ruins
+1 Triskelion
+1 Uktabi Orangutan
+1 Undiscovered Paradise
+4 Unearth
+2 Volrath&#x27;s Shapeshifter
+3 Wall of Roots
+2 Xantid Swarm
+4 Yavimaya Coast
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#pauper_golgari_altar_tron">Golgari Altar Tron</a><small>Pauper · 73 cartas em falta</small><button type="button" class="btn" data-copiar="cp-pauper_golgari_altar_tron">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-pauper_golgari_altar_tron">2 Myr Kinsmith
+4 Myr Retriever
+1 Pactdoll Terror
+4 Malevolent Rumble
+4 Eviscerator&#x27;s Insight
+4 Weather the Storm
+3 Ashnod&#x27;s Altar
+1 Blood Fountain
+4 Candy Trail
+1 Energy Refractor
+4 Expedition Map
+4 Giant&#x27;s Boulder
+3 Golem Foundry
+2 Ichor Wellspring
+2 Prophetic Prism
+2 Conduit Pylons
+1 Haunted Fengraf
+1 Slippery Karst
+4 Urza&#x27;s Mine
+4 Urza&#x27;s Power Plant
+4 Urza&#x27;s Tower
+3 Bramble Wurm
+2 Pilfer
+2 Ancient Grudge
+2 Breath Weapon
+3 Moment&#x27;s Peace
+2 Nihil Spellbomb
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#cedh_blue_farm">Blue Farm</a><small>cEDH · 2 cartas em falta</small><button type="button" class="btn" data-copiar="cp-cedh_blue_farm">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-cedh_blue_farm">1 Necrodominance
+1 Samut, Tyrant of Naktamun
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#cedh_cloud">Cloud</a><small>cEDH · 24 cartas em falta</small><button type="button" class="btn" data-copiar="cp-cedh_cloud">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-cedh_cloud">1 Battered Golem
+1 Blasting Station
+1 Call a Surprise Witness
+1 Chromatic Star
+1 Clock of Omens
+1 Extraction Specialist
+1 Fellwar Stone
+1 Gingerbrute
+1 Grinding Station
+1 Helm of Awakening
+1 Inspiring Statuary
+1 Leonin Relic-Warder
+1 Masterwork of Ingenuity
+1 Metalworker
+1 Nurturing Pixie
+1 Phyrexian Walker
+1 Recommission
+1 Remote Farm
+1 Ruins of Trokair
+1 Shield Sphere
+1 Skateboard
+1 Smothering Tithe
+1 Sunpearl Kirin
+1 Touch the Spirit Realm
+</pre></details></div><div class="wl"><div class="wlh"><a href="deck.html#dc_cloud">Cloud</a><small>Duel Commander · 23 cartas em falta</small><button type="button" class="btn" data-copiar="cp-dc_cloud">Copiar lista</button></div><details><summary>ver a lista</summary><pre class="wlt" id="cp-dc_cloud">1 Anointed Peacekeeper
+1 Talon Gates of Madara
+1 Aven Mindcensor
+1 Containment Priest
+1 Eiganjo Castle
+1 Field of Ruin
+1 Flickerwisp
+1 Mana Tithe
+1 Mirrex
+1 Restoration Magic
+1 Path to Exile
+1 Reprieve
+1 Seam Rip
+1 Hatut Zeraze Strike Force
+1 Glimmer Lens
+1 Ethersworn Canonist
+1 Erode
+1 Aven Interrupter
+1 The Mind Stone
+1 Archivist of Oghma
+1 Unexpectedly Absent
+1 Abandoned Air Temple
+1 White Orchid Phantom
+</pre></details></div></div><section id="geral"><h2 class="gt">Geral, por edição <small>78 edições · 374 cartas</small></h2><div class="ordem" role="group" aria-label="Ordem das edições"><button type="button" class="btn" data-ordem="recente" aria-pressed="true">Mais recente primeiro</button><button type="button" class="btn" data-ordem="antiga" aria-pressed="false">Mais antiga primeiro</button></div><div data-lista-ordem="recente"><div class="wlh"><button type="button" class="btn" data-copiar="cg-recente">Copiar lista</button></div><div class="gset"><h3>Spotlight Series (PSPL) · 2027</h3><ul><li>2 Harbinger of the Seas <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Stardates (SDS) · 2026</h3><ul><li>1 Minamo, School at Water&#x27;s Edge <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Special Guests (SPG) · 2026</h3><ul><li>4 Consign to Memory <small>· Izzet Affinity, Cutter Affinity, Oswald Affinity</small></li><li>1 Necrodominance <small>· Blue Farm</small></li></ul></div><div class="gset"><h3>Reality Fracture (FRA) · 2026</h3><ul><li>1 Samut, Tyrant of Naktamun <small>· Blue Farm</small></li></ul></div><div class="gset"><h3>The Hobbit (HOB) · 2026</h3><ul><li>4 Giant&#x27;s Boulder <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Marvel Super Heroes (MSH) · 2026</h3><ul><li>1 The Mind Stone <small>· Cloud</small></li></ul></div><div class="gset"><h3>Marvel Super Heroes Commander (MSC) · 2026</h3><ul><li>1 Hatut Zeraze Strike Force <small>· Cloud</small></li></ul></div><div class="gset"><h3>Secrets of Strixhaven Mystical Archive (SOA) · 2026</h3><ul><li>1 Abrade <small>· Welder Cam</small></li><li>3 Flusterstorm <small>· Welder Cam</small></li><li>2 Preordain <small>· Izzet Affinity</small></li><li>3 Prismatic Ending <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Secrets of Strixhaven Promos (PSOS) · 2026</h3><ul><li>1 Erode <small>· Cloud</small></li></ul></div><div class="gset"><h3>Teenage Mutant Ninja Turtles (TMT) · 2026</h3><ul><li>1 Sewer-veillance Cam <small>· Welder Cam</small></li></ul></div><div class="gset"><h3>Avatar: The Last Airbender Eternal (TLE) · 2025</h3><ul><li>1 Shattering Spree <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Avatar: The Last Airbender (TLA) · 2025</h3><ul><li>1 Abandoned Air Temple <small>· Cloud</small></li></ul></div><div class="gset"><h3>Edge of Eternities (EOE) · 2025</h3><ul><li>1 Seam Rip <small>· Cloud</small></li><li>4 Weapons Manufacturing <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Final Fantasy (FIN) · 2025</h3><ul><li>1 Restoration Magic <small>· Cloud</small></li><li>2 Vivi Ornitier <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Tarkir: Dragonstorm (TDM) · 2025</h3><ul><li>2 Cori-Steel Cutter <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Aetherdrift (DFT) · 2025</h3><ul><li>1 Pactdoll Terror <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Foundations (FDN) · 2024</h3><ul><li>2 Pilfer <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Bloomburrow Commander (BLC) · 2024</h3><ul><li>2 Teferi, Time Raveler <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Assassin&#x27;s Creed (ACR) · 2024</h3><ul><li>4 Fiery Islet <small>· Izzet Affinity, Cutter Affinity</small></li></ul></div><div class="gset"><h3>Modern Horizons 3 (MH3) · 2024</h3><ul><li>3 Arena of Glory <small>· Welder Cam</small></li><li>4 Eviscerator&#x27;s Insight <small>· Golgari Altar Tron</small></li><li>4 Malevolent Rumble <small>· Golgari Altar Tron</small></li><li>1 Strix Serenade <small>· Cutter Affinity</small></li><li>4 Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar <small>· Cutter Affinity, Oswald Affinity</small></li><li>1 White Orchid Phantom <small>· Cloud</small></li></ul></div><div class="gset"><h3>Modern Horizons 3 Commander (M3C) · 2024</h3><ul><li>1 Talon Gates of Madara <small>· Cloud</small></li></ul></div><div class="gset"><h3>Outlaws of Thunder Junction (OTJ) · 2024</h3><ul><li>1 Aven Interrupter <small>· Cloud</small></li><li>2 Conduit Pylons <small>· Golgari Altar Tron</small></li><li>4 Spirebluff Canal <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Murders at Karlov Manor Promos (PMKM) · 2024</h3><ul><li>1 Thundering Falls <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Murders at Karlov Manor (MKM) · 2024</h3><ul><li>1 Meticulous Archive <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Secret Lair Drop (SLD) · 2023</h3><ul><li>3 Ashnod&#x27;s Altar <small>· Golgari Altar Tron</small></li><li>2 Blood Moon <small>· Izzet Affinity</small></li><li>1 Eiganjo Castle <small>· Cloud</small></li><li>3 Galvanic Blast <small>· Izzet Affinity</small></li><li>3 Moment&#x27;s Peace <small>· Golgari Altar Tron</small></li><li>1 Pyrite Spellbomb <small>· Welder Cam</small></li><li>2 Seat of the Synod <small>· Welder Cam</small></li><li>1 Shadowspear <small>· Izzet Affinity, Oswald Affinity</small></li><li>1 Soul-Guide Lantern <small>· Oswald Affinity</small></li><li>1 Swan Song <small>· Izzet Affinity</small></li><li>1 Temporal Trespass <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>The Lost Caverns of Ixalan Commander (LCC) · 2023</h3><ul><li>4 Expedition Map <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Wilds of Eldraine: Enchanting Tales (WOT) · 2023</h3><ul><li>1 Smothering Tithe <small>· Cloud</small></li></ul></div><div class="gset"><h3>Wilds of Eldraine (WOE) · 2023</h3><ul><li>4 Candy Trail <small>· Golgari Altar Tron</small></li><li>2 Prophetic Prism <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Commander Masters (CMM) · 2023</h3><ul><li>1 Fellwar Stone <small>· Cloud</small></li></ul></div><div class="gset"><h3>The Lord of the Rings: Tales of Middle-earth (LTR) · 2023</h3><ul><li>2 Flame of Anor <small>· Cutter Affinity</small></li><li>1 Reprieve <small>· Cloud</small></li></ul></div><div class="gset"><h3>Secret Lair Promo (SLP) · 2023</h3><ul><li>1 Sunpearl Kirin <small>· Cloud</small></li><li>2 Unholy Heat <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Phyrexia: All Will Be One Promos (PONE) · 2023</h3><ul><li>1 Mirrex <small>· Cloud</small></li></ul></div><div class="gset"><h3>Phyrexia: All Will Be One (ONE) · 2023</h3><ul><li>2 Myr Kinsmith <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Dominaria Remastered (DMR) · 2023</h3><ul><li>1 Damping Sphere <small>· Izzet Affinity</small></li><li>1 Helm of Awakening <small>· Cloud</small></li><li>1 Slippery Karst <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Regional Championship Qualifiers 2023 (PR23) · 2023</h3><ul><li>1 Mystical Dispute <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>The Brothers&#x27; War (BRO) · 2022</h3><ul><li>1 Energy Refractor <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Dominaria United (DMU) · 2022</h3><ul><li>1 Anointed Peacekeeper <small>· Cloud</small></li><li>2 Shivan Reef <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Double Masters 2022 (2X2) · 2022</h3><ul><li>1 Flickerwisp <small>· Cloud</small></li><li>2 Force of Negation <small>· Cutter Affinity, Oswald Affinity</small></li></ul></div><div class="gset"><h3>Commander Legends: Battle for Baldur&#x27;s Gate (CLB) · 2022</h3><ul><li>1 Archivist of Oghma <small>· Cloud</small></li><li>2 Breath Weapon <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Kamigawa: Neon Dynasty Promos (PNEO) · 2022</h3><ul><li>1 Otawara, Soaring City <small>· Cutter Affinity, Oswald Affinity</small></li></ul></div><div class="gset"><h3>Innistrad: Crimson Vow (VOW) · 2021</h3><ul><li>1 Blood Fountain <small>· Golgari Altar Tron</small></li><li>3 Bramble Wurm <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Innistrad: Midnight Hunt (MID) · 2021</h3><ul><li>1 Field of Ruin <small>· Cloud</small></li></ul></div><div class="gset"><h3>Love Your LGS 2021 (PLG21) · 2021</h3><ul><li>1 Aven Mindcensor <small>· Cloud</small></li></ul></div><div class="gset"><h3>Strixhaven Mystical Archive (STA) · 2021</h3><ul><li>4 Weather the Storm <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Time Spiral Remastered (TSR) · 2021</h3><ul><li>1 Mana Tithe <small>· Cloud</small></li></ul></div><div class="gset"><h3>Double Masters (2XM) · 2020</h3><ul><li>1 Ethersworn Canonist <small>· Cloud</small></li><li>2 Ichor Wellspring <small>· Golgari Altar Tron</small></li><li>4 Myr Retriever <small>· Golgari Altar Tron</small></li><li>1 Path to Exile <small>· Cloud</small></li><li>4 Urza&#x27;s Mine <small>· Golgari Altar Tron</small></li><li>4 Urza&#x27;s Power Plant <small>· Golgari Altar Tron</small></li><li>4 Urza&#x27;s Tower <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Core Set 2021 Promos (PM21) · 2020</h3><ul><li>1 Containment Priest <small>· Cloud</small></li></ul></div><div class="gset"><h3>Dominaria (DOM) · 2018</h3><ul><li>4 Mox Amber <small>· Cutter Affinity, Oswald Affinity</small></li></ul></div><div class="gset"><h3>Masters 25 (A25) · 2018</h3><ul><li>1 Haunted Fengraf <small>· Golgari Altar Tron</small></li><li>2 Nihil Spellbomb <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Modern Masters 2017 (MM3) · 2017</h3><ul><li>2 Ancient Grudge <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Kaladesh Inventions (MPS) · 2016</h3><ul><li>4 Lotus Petal <small>· Welder Cam</small></li></ul></div><div class="gset"><h3>Eternal Masters (EMA) · 2016</h3><ul><li>1 Unexpectedly Absent <small>· Cloud</small></li></ul></div><div class="gset"><h3>Scars of Mirrodin (SOM) · 2010</h3><ul><li>3 Golem Foundry <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Time Spiral Timeshifted (TSB) · 2006</h3><ul><li>2 Tormod&#x27;s Crypt <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Scourge (SCG) · 2003</h3><ul><li>2 Xantid Swarm <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Legions (LGN) · 2003</h3><ul><li>1 Akroma, Angel of Wrath <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Onslaught (ONS) · 2002</h3><ul><li>1 Enchantress&#x27;s Presence <small>· Enchantress</small></li><li>1 Exalted Angel <small>· UW Replenish</small></li></ul></div><div class="gset"><h3>Judgment (JUD) · 2002</h3><ul><li>1 Battlefield Scrounger <small>· Full English Breakfast</small></li><li>4 Cabal Therapy <small>· Full English Breakfast</small></li><li>1 Krosan Reclamation <small>· Full English Breakfast</small></li><li>2 Ray of Revelation <small>· Enchantress, Full English Breakfast</small></li><li>2 Solitary Confinement <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Odyssey (ODY) · 2001</h3><ul><li>1 Auramancer <small>· Full English Breakfast</small></li><li>1 Karmic Justice <small>· Enchantress</small></li><li>1 Skycloud Expanse <small>· UW Replenish</small></li></ul></div><div class="gset"><h3>Apocalypse (APC) · 2001</h3><ul><li>4 Llanowar Wastes <small>· Full English Breakfast</small></li><li>4 Yavimaya Coast <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Seventh Edition (7ED) · 2001</h3><ul><li>3 Brushland <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Planeshift (PLS) · 2001</h3><ul><li>2 Meddling Mage <small>· UW Replenish</small></li><li>1 Orim&#x27;s Chant <small>· UW Replenish</small></li><li>1 Treva&#x27;s Ruins <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Invasion (INV) · 2000</h3><ul><li>4 Sterling Grove <small>· Enchantress</small></li><li>2 Tsabo&#x27;s Web <small>· UW Replenish</small></li></ul></div><div class="gset"><h3>Nemesis (NEM) · 2000</h3><ul><li>2 Parallax Wave <small>· Enchantress</small></li><li>4 Seal of Cleansing <small>· UW Replenish, Enchantress</small></li></ul></div><div class="gset"><h3>Mercadian Masques (MMQ) · 1999</h3><ul><li>1 Squee, Goblin Nabob <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Urza&#x27;s Destiny (UDS) · 1999</h3><ul><li>1 Opalescence <small>· Enchantress</small></li><li>3 Replenish <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Urza&#x27;s Legacy (ULG) · 1999</h3><ul><li>1 Ghitu Slinger <small>· Full English Breakfast</small></li><li>1 Karmic Guide <small>· Full English Breakfast</small></li><li>1 Palinchron <small>· Full English Breakfast</small></li><li>4 Unearth <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Urza&#x27;s Saga (USG) · 1998</h3><ul><li>2 Argothian Enchantress <small>· Enchantress</small></li><li>1 Exploration <small>· Enchantress</small></li><li>1 Monk Realist <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Stronghold (STH) · 1998</h3><ul><li>4 Hermit Druid <small>· Full English Breakfast</small></li><li>1 Sacred Ground <small>· Enchantress</small></li><li>2 Volrath&#x27;s Shapeshifter <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Tempest (TMP) · 1997</h3><ul><li>2 Eladamri&#x27;s Vineyard <small>· Full English Breakfast</small></li><li>3 Reflecting Pool <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Weatherlight (WTH) · 1997</h3><ul><li>2 Abeyance <small>· UW Replenish, Enchantress</small></li><li>1 Aura of Silence <small>· Enchantress</small></li><li>1 Gaea&#x27;s Blessing <small>· Enchantress</small></li><li>4 Gemstone Mine <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Fifth Edition (5ED) · 1997</h3><ul><li>4 City of Brass <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Visions (VIS) · 1997</h3><ul><li>1 Uktabi Orangutan <small>· Full English Breakfast</small></li><li>1 Undiscovered Paradise <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Mirage (MIR) · 1996</h3><ul><li>1 Enlightened Tutor <small>· Full English Breakfast</small></li><li>3 Wall of Roots <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Alliances (ALL) · 1996</h3><ul><li>2 Elvish Spirit Guide <small>· Full English Breakfast</small></li><li>1 Phyrexian Devourer <small>· Full English Breakfast</small></li><li>1 Shield Sphere <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Ice Age (ICE) · 1995</h3><ul><li>2 Hydroblast <small>· UW Replenish</small></li><li>2 Pyroclasm <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Fourth Edition (4ED) · 1995</h3><ul><li>5 Swords to Plowshares <small>· UW Replenish, Enchantress</small></li></ul></div><div class="gset"><h3>Fourth Edition Foreign Black Border (4BB) · 1995</h3><ul><li>1 Animate Dead <small>· Full English Breakfast</small></li><li>4 Birds of Paradise <small>· Full English Breakfast</small></li><li>1 Swords to Plowshares <small>· Full English Breakfast</small></li><li>1 Triskelion <small>· Full English Breakfast</small></li><li>4 Wild Growth <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Sem versão borderless foil</h3><ul><li>1 Aether Spellbomb (MMA) <small>· Cutter Affinity</small></li><li>4 Anthropological Mission (TRK) <small>· Cutter Affinity, Oswald Affinity</small></li><li>4 Boomerang Basics (TLA) <small>· Cutter Affinity, Welder Cam</small></li><li>3 Claws of Gix (TSB) <small>· Izzet Affinity</small></li><li>2 Disruptor Flute (MH3) <small>· Izzet Affinity, Oswald Affinity, Welder Cam</small></li><li>4 Engineered Explosives (TRK) <small>· Izzet Affinity, Cutter Affinity</small></li><li>1 Glimmer Lens (ONC) <small>· Cloud</small></li><li>1 Grinding Station (5DN) <small>· Oswald Affinity</small></li><li>1 Haywire Mite (PLST) <small>· Oswald Affinity, Welder Cam</small></li><li>4 Kappa Cannoneer (FDC) <small>· Izzet Affinity, Welder Cam</small></li><li>2 Lion&#x27;s Eye Diamond (MIR) <small>· Welder Cam</small></li><li>1 Lost in the Maze (MKM) <small>· Welder Cam</small></li><li>3 Melded Moxite (EOE) <small>· Welder Cam</small></li><li>4 Metallic Rebuke (2XM) <small>· Izzet Affinity, Cutter Affinity, Oswald Affinity</small></li><li>3 Oswald Fiddlebender (PAFR) <small>· Oswald Affinity</small></li><li>4 Pinnacle Emissary (PEOE) <small>· Izzet Affinity</small></li><li>3 Portable Hole (AFR) <small>· Oswald Affinity</small></li><li>2 Pyroclasm (DSK) <small>· Cutter Affinity</small></li><li>1 Salvage Titan (2XM) <small>· Izzet Affinity</small></li><li>1 Sink into Stupor // Soporific Springs (MH3) <small>· Cutter Affinity</small></li><li>1 Test of Talents (STX) <small>· Oswald Affinity</small></li><li>4 Tormod&#x27;s Crypt (M21) <small>· Izzet Affinity, Cutter Affinity, Oswald Affinity, Welder Cam</small></li><li>1 Torpor Orb (MB2) <small>· Welder Cam</small></li><li>1 Vexing Bauble (MH3) <small>· Oswald Affinity</small></li><li>2 Welding Jar (2XM) <small>· Izzet Affinity</small></li><li>1 Whipflare (NPH) <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Sem versão borderless nonfoil</h3><ul><li>1 Battered Golem (5DN) <small>· Cloud</small></li><li>1 Blasting Station (PLST) <small>· Cloud</small></li><li>1 Call a Surprise Witness (MKM) <small>· Cloud</small></li><li>1 Chromatic Star (TSR) <small>· Cloud</small></li><li>1 Clock of Omens (5DN) <small>· Cloud</small></li><li>1 Extraction Specialist (SNC) <small>· Cloud</small></li><li>1 Gingerbrute (WOE) <small>· Cloud</small></li><li>1 Grinding Station (5DN) <small>· Cloud</small></li><li>1 Inspiring Statuary (FIC) <small>· Cloud</small></li><li>1 Leonin Relic-Warder (MBS) <small>· Cloud</small></li><li>1 Masterwork of Ingenuity (PIP) <small>· Cloud</small></li><li>1 Metalworker (UDS) <small>· Cloud</small></li><li>1 Nurturing Pixie (OTJ) <small>· Cloud</small></li><li>1 Phyrexian Walker (PLST) <small>· Cloud</small></li><li>1 Recommission (BRO) <small>· Cloud</small></li><li>1 Remote Farm (MMQ) <small>· Cloud</small></li><li>1 Ruins of Trokair (5ED) <small>· Cloud</small></li><li>1 Shield Sphere (ALL) <small>· Cloud</small></li><li>1 Skateboard (TMT) <small>· Cloud</small></li><li>1 Touch the Spirit Realm (PLST) <small>· Cloud</small></li></ul></div><details><summary>ver em texto</summary><pre class="wlt" id="cg-recente">Spotlight Series (PSPL) · 2027
+2 Harbinger of the Seas
+
+Stardates (SDS) · 2026
+1 Minamo, School at Water&#x27;s Edge
+
+Special Guests (SPG) · 2026
+4 Consign to Memory
+1 Necrodominance
+
+Reality Fracture (FRA) · 2026
+1 Samut, Tyrant of Naktamun
+
+The Hobbit (HOB) · 2026
+4 Giant&#x27;s Boulder
+
+Marvel Super Heroes (MSH) · 2026
+1 The Mind Stone
+
+Marvel Super Heroes Commander (MSC) · 2026
+1 Hatut Zeraze Strike Force
+
+Secrets of Strixhaven Mystical Archive (SOA) · 2026
+1 Abrade
+3 Flusterstorm
+2 Preordain
+3 Prismatic Ending
+
+Secrets of Strixhaven Promos (PSOS) · 2026
+1 Erode
+
+Teenage Mutant Ninja Turtles (TMT) · 2026
+1 Sewer-veillance Cam
+
+Avatar: The Last Airbender Eternal (TLE) · 2025
+1 Shattering Spree
+
+Avatar: The Last Airbender (TLA) · 2025
+1 Abandoned Air Temple
+
+Edge of Eternities (EOE) · 2025
+1 Seam Rip
+4 Weapons Manufacturing
+
+Final Fantasy (FIN) · 2025
+1 Restoration Magic
+2 Vivi Ornitier
+
+Tarkir: Dragonstorm (TDM) · 2025
+2 Cori-Steel Cutter
+
+Aetherdrift (DFT) · 2025
+1 Pactdoll Terror
+
+Foundations (FDN) · 2024
+2 Pilfer
+
+Bloomburrow Commander (BLC) · 2024
+2 Teferi, Time Raveler
+
+Assassin&#x27;s Creed (ACR) · 2024
+4 Fiery Islet
+
+Modern Horizons 3 (MH3) · 2024
+3 Arena of Glory
+4 Eviscerator&#x27;s Insight
+4 Malevolent Rumble
+1 Strix Serenade
+4 Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar
+1 White Orchid Phantom
+
+Modern Horizons 3 Commander (M3C) · 2024
+1 Talon Gates of Madara
+
+Outlaws of Thunder Junction (OTJ) · 2024
+1 Aven Interrupter
+2 Conduit Pylons
+4 Spirebluff Canal
+
+Murders at Karlov Manor Promos (PMKM) · 2024
+1 Thundering Falls
+
+Murders at Karlov Manor (MKM) · 2024
+1 Meticulous Archive
+
+Secret Lair Drop (SLD) · 2023
+3 Ashnod&#x27;s Altar
+2 Blood Moon
+1 Eiganjo Castle
+3 Galvanic Blast
+3 Moment&#x27;s Peace
+1 Pyrite Spellbomb
+2 Seat of the Synod
+1 Shadowspear
+1 Soul-Guide Lantern
+1 Swan Song
+1 Temporal Trespass
+
+The Lost Caverns of Ixalan Commander (LCC) · 2023
+4 Expedition Map
+
+Wilds of Eldraine: Enchanting Tales (WOT) · 2023
+1 Smothering Tithe
+
+Wilds of Eldraine (WOE) · 2023
+4 Candy Trail
+2 Prophetic Prism
+
+Commander Masters (CMM) · 2023
+1 Fellwar Stone
+
+The Lord of the Rings: Tales of Middle-earth (LTR) · 2023
+2 Flame of Anor
+1 Reprieve
+
+Secret Lair Promo (SLP) · 2023
+1 Sunpearl Kirin
+2 Unholy Heat
+
+Phyrexia: All Will Be One Promos (PONE) · 2023
+1 Mirrex
+
+Phyrexia: All Will Be One (ONE) · 2023
+2 Myr Kinsmith
+
+Dominaria Remastered (DMR) · 2023
+1 Damping Sphere
+1 Helm of Awakening
+1 Slippery Karst
+
+Regional Championship Qualifiers 2023 (PR23) · 2023
+1 Mystical Dispute
+
+The Brothers&#x27; War (BRO) · 2022
+1 Energy Refractor
+
+Dominaria United (DMU) · 2022
+1 Anointed Peacekeeper
+2 Shivan Reef
+
+Double Masters 2022 (2X2) · 2022
+1 Flickerwisp
+2 Force of Negation
+
+Commander Legends: Battle for Baldur&#x27;s Gate (CLB) · 2022
+1 Archivist of Oghma
+2 Breath Weapon
+
+Kamigawa: Neon Dynasty Promos (PNEO) · 2022
+1 Otawara, Soaring City
+
+Innistrad: Crimson Vow (VOW) · 2021
+1 Blood Fountain
+3 Bramble Wurm
+
+Innistrad: Midnight Hunt (MID) · 2021
+1 Field of Ruin
+
+Love Your LGS 2021 (PLG21) · 2021
+1 Aven Mindcensor
+
+Strixhaven Mystical Archive (STA) · 2021
+4 Weather the Storm
+
+Time Spiral Remastered (TSR) · 2021
+1 Mana Tithe
+
+Double Masters (2XM) · 2020
+1 Ethersworn Canonist
+2 Ichor Wellspring
+4 Myr Retriever
+1 Path to Exile
+4 Urza&#x27;s Mine
+4 Urza&#x27;s Power Plant
+4 Urza&#x27;s Tower
+
+Core Set 2021 Promos (PM21) · 2020
+1 Containment Priest
+
+Dominaria (DOM) · 2018
+4 Mox Amber
+
+Masters 25 (A25) · 2018
+1 Haunted Fengraf
+2 Nihil Spellbomb
+
+Modern Masters 2017 (MM3) · 2017
+2 Ancient Grudge
+
+Kaladesh Inventions (MPS) · 2016
+4 Lotus Petal
+
+Eternal Masters (EMA) · 2016
+1 Unexpectedly Absent
+
+Scars of Mirrodin (SOM) · 2010
+3 Golem Foundry
+
+Time Spiral Timeshifted (TSB) · 2006
+2 Tormod&#x27;s Crypt
+
+Scourge (SCG) · 2003
+2 Xantid Swarm
+
+Legions (LGN) · 2003
+1 Akroma, Angel of Wrath
+
+Onslaught (ONS) · 2002
+1 Enchantress&#x27;s Presence
+1 Exalted Angel
+
+Judgment (JUD) · 2002
+1 Battlefield Scrounger
+4 Cabal Therapy
+1 Krosan Reclamation
+2 Ray of Revelation
+2 Solitary Confinement
+
+Odyssey (ODY) · 2001
+1 Auramancer
+1 Karmic Justice
+1 Skycloud Expanse
+
+Apocalypse (APC) · 2001
+4 Llanowar Wastes
+4 Yavimaya Coast
+
+Seventh Edition (7ED) · 2001
+3 Brushland
+
+Planeshift (PLS) · 2001
+2 Meddling Mage
+1 Orim&#x27;s Chant
+1 Treva&#x27;s Ruins
+
+Invasion (INV) · 2000
+4 Sterling Grove
+2 Tsabo&#x27;s Web
+
+Nemesis (NEM) · 2000
+2 Parallax Wave
+4 Seal of Cleansing
+
+Mercadian Masques (MMQ) · 1999
+1 Squee, Goblin Nabob
+
+Urza&#x27;s Destiny (UDS) · 1999
+1 Opalescence
+3 Replenish
+
+Urza&#x27;s Legacy (ULG) · 1999
+1 Ghitu Slinger
+1 Karmic Guide
+1 Palinchron
+4 Unearth
+
+Urza&#x27;s Saga (USG) · 1998
+2 Argothian Enchantress
+1 Exploration
+1 Monk Realist
+
+Stronghold (STH) · 1998
+4 Hermit Druid
+1 Sacred Ground
+2 Volrath&#x27;s Shapeshifter
+
+Tempest (TMP) · 1997
+2 Eladamri&#x27;s Vineyard
+3 Reflecting Pool
+
+Weatherlight (WTH) · 1997
+2 Abeyance
+1 Aura of Silence
+1 Gaea&#x27;s Blessing
+4 Gemstone Mine
+
+Fifth Edition (5ED) · 1997
+4 City of Brass
+
+Visions (VIS) · 1997
+1 Uktabi Orangutan
+1 Undiscovered Paradise
+
+Mirage (MIR) · 1996
+1 Enlightened Tutor
+3 Wall of Roots
+
+Alliances (ALL) · 1996
+2 Elvish Spirit Guide
+1 Phyrexian Devourer
+1 Shield Sphere
+
+Ice Age (ICE) · 1995
+2 Hydroblast
+2 Pyroclasm
+
+Fourth Edition (4ED) · 1995
+5 Swords to Plowshares
+
+Fourth Edition Foreign Black Border (4BB) · 1995
+1 Animate Dead
+4 Birds of Paradise
+1 Swords to Plowshares
+1 Triskelion
+4 Wild Growth
+
+Sem versão borderless foil
+1 Aether Spellbomb (MMA)
+4 Anthropological Mission (TRK)
+4 Boomerang Basics (TLA)
+3 Claws of Gix (TSB)
+2 Disruptor Flute (MH3)
+4 Engineered Explosives (TRK)
+1 Glimmer Lens (ONC)
+1 Grinding Station (5DN)
+1 Haywire Mite (PLST)
+4 Kappa Cannoneer (FDC)
+2 Lion&#x27;s Eye Diamond (MIR)
+1 Lost in the Maze (MKM)
+3 Melded Moxite (EOE)
+4 Metallic Rebuke (2XM)
+3 Oswald Fiddlebender (PAFR)
+4 Pinnacle Emissary (PEOE)
+3 Portable Hole (AFR)
+2 Pyroclasm (DSK)
+1 Salvage Titan (2XM)
+1 Sink into Stupor // Soporific Springs (MH3)
+1 Test of Talents (STX)
+4 Tormod&#x27;s Crypt (M21)
+1 Torpor Orb (MB2)
+1 Vexing Bauble (MH3)
+2 Welding Jar (2XM)
+1 Whipflare (NPH)
+
+Sem versão borderless nonfoil
+1 Battered Golem (5DN)
+1 Blasting Station (PLST)
+1 Call a Surprise Witness (MKM)
+1 Chromatic Star (TSR)
+1 Clock of Omens (5DN)
+1 Extraction Specialist (SNC)
+1 Gingerbrute (WOE)
+1 Grinding Station (5DN)
+1 Inspiring Statuary (FIC)
+1 Leonin Relic-Warder (MBS)
+1 Masterwork of Ingenuity (PIP)
+1 Metalworker (UDS)
+1 Nurturing Pixie (OTJ)
+1 Phyrexian Walker (PLST)
+1 Recommission (BRO)
+1 Remote Farm (MMQ)
+1 Ruins of Trokair (5ED)
+1 Shield Sphere (ALL)
+1 Skateboard (TMT)
+1 Touch the Spirit Realm (PLST)
+</pre></details></div><div data-lista-ordem="antiga" hidden><div class="wlh"><button type="button" class="btn" data-copiar="cg-antiga">Copiar lista</button></div><div class="gset"><h3>Fourth Edition Foreign Black Border (4BB) · 1995</h3><ul><li>1 Animate Dead <small>· Full English Breakfast</small></li><li>4 Birds of Paradise <small>· Full English Breakfast</small></li><li>1 Swords to Plowshares <small>· Full English Breakfast</small></li><li>1 Triskelion <small>· Full English Breakfast</small></li><li>4 Wild Growth <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Fourth Edition (4ED) · 1995</h3><ul><li>5 Swords to Plowshares <small>· UW Replenish, Enchantress</small></li></ul></div><div class="gset"><h3>Ice Age (ICE) · 1995</h3><ul><li>2 Hydroblast <small>· UW Replenish</small></li><li>2 Pyroclasm <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Alliances (ALL) · 1996</h3><ul><li>2 Elvish Spirit Guide <small>· Full English Breakfast</small></li><li>1 Phyrexian Devourer <small>· Full English Breakfast</small></li><li>1 Shield Sphere <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Mirage (MIR) · 1996</h3><ul><li>1 Enlightened Tutor <small>· Full English Breakfast</small></li><li>3 Wall of Roots <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Visions (VIS) · 1997</h3><ul><li>1 Uktabi Orangutan <small>· Full English Breakfast</small></li><li>1 Undiscovered Paradise <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Fifth Edition (5ED) · 1997</h3><ul><li>4 City of Brass <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Weatherlight (WTH) · 1997</h3><ul><li>2 Abeyance <small>· UW Replenish, Enchantress</small></li><li>1 Aura of Silence <small>· Enchantress</small></li><li>1 Gaea&#x27;s Blessing <small>· Enchantress</small></li><li>4 Gemstone Mine <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Tempest (TMP) · 1997</h3><ul><li>2 Eladamri&#x27;s Vineyard <small>· Full English Breakfast</small></li><li>3 Reflecting Pool <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Stronghold (STH) · 1998</h3><ul><li>4 Hermit Druid <small>· Full English Breakfast</small></li><li>1 Sacred Ground <small>· Enchantress</small></li><li>2 Volrath&#x27;s Shapeshifter <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Urza&#x27;s Saga (USG) · 1998</h3><ul><li>2 Argothian Enchantress <small>· Enchantress</small></li><li>1 Exploration <small>· Enchantress</small></li><li>1 Monk Realist <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Urza&#x27;s Legacy (ULG) · 1999</h3><ul><li>1 Ghitu Slinger <small>· Full English Breakfast</small></li><li>1 Karmic Guide <small>· Full English Breakfast</small></li><li>1 Palinchron <small>· Full English Breakfast</small></li><li>4 Unearth <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Urza&#x27;s Destiny (UDS) · 1999</h3><ul><li>1 Opalescence <small>· Enchantress</small></li><li>3 Replenish <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Mercadian Masques (MMQ) · 1999</h3><ul><li>1 Squee, Goblin Nabob <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Nemesis (NEM) · 2000</h3><ul><li>2 Parallax Wave <small>· Enchantress</small></li><li>4 Seal of Cleansing <small>· UW Replenish, Enchantress</small></li></ul></div><div class="gset"><h3>Invasion (INV) · 2000</h3><ul><li>4 Sterling Grove <small>· Enchantress</small></li><li>2 Tsabo&#x27;s Web <small>· UW Replenish</small></li></ul></div><div class="gset"><h3>Planeshift (PLS) · 2001</h3><ul><li>2 Meddling Mage <small>· UW Replenish</small></li><li>1 Orim&#x27;s Chant <small>· UW Replenish</small></li><li>1 Treva&#x27;s Ruins <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Seventh Edition (7ED) · 2001</h3><ul><li>3 Brushland <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Apocalypse (APC) · 2001</h3><ul><li>4 Llanowar Wastes <small>· Full English Breakfast</small></li><li>4 Yavimaya Coast <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Odyssey (ODY) · 2001</h3><ul><li>1 Auramancer <small>· Full English Breakfast</small></li><li>1 Karmic Justice <small>· Enchantress</small></li><li>1 Skycloud Expanse <small>· UW Replenish</small></li></ul></div><div class="gset"><h3>Judgment (JUD) · 2002</h3><ul><li>1 Battlefield Scrounger <small>· Full English Breakfast</small></li><li>4 Cabal Therapy <small>· Full English Breakfast</small></li><li>1 Krosan Reclamation <small>· Full English Breakfast</small></li><li>2 Ray of Revelation <small>· Enchantress, Full English Breakfast</small></li><li>2 Solitary Confinement <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Onslaught (ONS) · 2002</h3><ul><li>1 Enchantress&#x27;s Presence <small>· Enchantress</small></li><li>1 Exalted Angel <small>· UW Replenish</small></li></ul></div><div class="gset"><h3>Legions (LGN) · 2003</h3><ul><li>1 Akroma, Angel of Wrath <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Scourge (SCG) · 2003</h3><ul><li>2 Xantid Swarm <small>· Full English Breakfast</small></li></ul></div><div class="gset"><h3>Time Spiral Timeshifted (TSB) · 2006</h3><ul><li>2 Tormod&#x27;s Crypt <small>· Enchantress</small></li></ul></div><div class="gset"><h3>Scars of Mirrodin (SOM) · 2010</h3><ul><li>3 Golem Foundry <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Eternal Masters (EMA) · 2016</h3><ul><li>1 Unexpectedly Absent <small>· Cloud</small></li></ul></div><div class="gset"><h3>Kaladesh Inventions (MPS) · 2016</h3><ul><li>4 Lotus Petal <small>· Welder Cam</small></li></ul></div><div class="gset"><h3>Modern Masters 2017 (MM3) · 2017</h3><ul><li>2 Ancient Grudge <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Masters 25 (A25) · 2018</h3><ul><li>1 Haunted Fengraf <small>· Golgari Altar Tron</small></li><li>2 Nihil Spellbomb <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Dominaria (DOM) · 2018</h3><ul><li>4 Mox Amber <small>· Cutter Affinity, Oswald Affinity</small></li></ul></div><div class="gset"><h3>Core Set 2021 Promos (PM21) · 2020</h3><ul><li>1 Containment Priest <small>· Cloud</small></li></ul></div><div class="gset"><h3>Double Masters (2XM) · 2020</h3><ul><li>1 Ethersworn Canonist <small>· Cloud</small></li><li>2 Ichor Wellspring <small>· Golgari Altar Tron</small></li><li>4 Myr Retriever <small>· Golgari Altar Tron</small></li><li>1 Path to Exile <small>· Cloud</small></li><li>4 Urza&#x27;s Mine <small>· Golgari Altar Tron</small></li><li>4 Urza&#x27;s Power Plant <small>· Golgari Altar Tron</small></li><li>4 Urza&#x27;s Tower <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Time Spiral Remastered (TSR) · 2021</h3><ul><li>1 Mana Tithe <small>· Cloud</small></li></ul></div><div class="gset"><h3>Strixhaven Mystical Archive (STA) · 2021</h3><ul><li>4 Weather the Storm <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Love Your LGS 2021 (PLG21) · 2021</h3><ul><li>1 Aven Mindcensor <small>· Cloud</small></li></ul></div><div class="gset"><h3>Innistrad: Midnight Hunt (MID) · 2021</h3><ul><li>1 Field of Ruin <small>· Cloud</small></li></ul></div><div class="gset"><h3>Innistrad: Crimson Vow (VOW) · 2021</h3><ul><li>1 Blood Fountain <small>· Golgari Altar Tron</small></li><li>3 Bramble Wurm <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Kamigawa: Neon Dynasty Promos (PNEO) · 2022</h3><ul><li>1 Otawara, Soaring City <small>· Cutter Affinity, Oswald Affinity</small></li></ul></div><div class="gset"><h3>Commander Legends: Battle for Baldur&#x27;s Gate (CLB) · 2022</h3><ul><li>1 Archivist of Oghma <small>· Cloud</small></li><li>2 Breath Weapon <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Double Masters 2022 (2X2) · 2022</h3><ul><li>1 Flickerwisp <small>· Cloud</small></li><li>2 Force of Negation <small>· Cutter Affinity, Oswald Affinity</small></li></ul></div><div class="gset"><h3>Dominaria United (DMU) · 2022</h3><ul><li>1 Anointed Peacekeeper <small>· Cloud</small></li><li>2 Shivan Reef <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>The Brothers&#x27; War (BRO) · 2022</h3><ul><li>1 Energy Refractor <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Regional Championship Qualifiers 2023 (PR23) · 2023</h3><ul><li>1 Mystical Dispute <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Dominaria Remastered (DMR) · 2023</h3><ul><li>1 Damping Sphere <small>· Izzet Affinity</small></li><li>1 Helm of Awakening <small>· Cloud</small></li><li>1 Slippery Karst <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Phyrexia: All Will Be One (ONE) · 2023</h3><ul><li>2 Myr Kinsmith <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Phyrexia: All Will Be One Promos (PONE) · 2023</h3><ul><li>1 Mirrex <small>· Cloud</small></li></ul></div><div class="gset"><h3>Secret Lair Promo (SLP) · 2023</h3><ul><li>1 Sunpearl Kirin <small>· Cloud</small></li><li>2 Unholy Heat <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>The Lord of the Rings: Tales of Middle-earth (LTR) · 2023</h3><ul><li>2 Flame of Anor <small>· Cutter Affinity</small></li><li>1 Reprieve <small>· Cloud</small></li></ul></div><div class="gset"><h3>Commander Masters (CMM) · 2023</h3><ul><li>1 Fellwar Stone <small>· Cloud</small></li></ul></div><div class="gset"><h3>Wilds of Eldraine (WOE) · 2023</h3><ul><li>4 Candy Trail <small>· Golgari Altar Tron</small></li><li>2 Prophetic Prism <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Wilds of Eldraine: Enchanting Tales (WOT) · 2023</h3><ul><li>1 Smothering Tithe <small>· Cloud</small></li></ul></div><div class="gset"><h3>The Lost Caverns of Ixalan Commander (LCC) · 2023</h3><ul><li>4 Expedition Map <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Secret Lair Drop (SLD) · 2023</h3><ul><li>3 Ashnod&#x27;s Altar <small>· Golgari Altar Tron</small></li><li>2 Blood Moon <small>· Izzet Affinity</small></li><li>1 Eiganjo Castle <small>· Cloud</small></li><li>3 Galvanic Blast <small>· Izzet Affinity</small></li><li>3 Moment&#x27;s Peace <small>· Golgari Altar Tron</small></li><li>1 Pyrite Spellbomb <small>· Welder Cam</small></li><li>2 Seat of the Synod <small>· Welder Cam</small></li><li>1 Shadowspear <small>· Izzet Affinity, Oswald Affinity</small></li><li>1 Soul-Guide Lantern <small>· Oswald Affinity</small></li><li>1 Swan Song <small>· Izzet Affinity</small></li><li>1 Temporal Trespass <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Murders at Karlov Manor (MKM) · 2024</h3><ul><li>1 Meticulous Archive <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Murders at Karlov Manor Promos (PMKM) · 2024</h3><ul><li>1 Thundering Falls <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Outlaws of Thunder Junction (OTJ) · 2024</h3><ul><li>1 Aven Interrupter <small>· Cloud</small></li><li>2 Conduit Pylons <small>· Golgari Altar Tron</small></li><li>4 Spirebluff Canal <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Modern Horizons 3 Commander (M3C) · 2024</h3><ul><li>1 Talon Gates of Madara <small>· Cloud</small></li></ul></div><div class="gset"><h3>Modern Horizons 3 (MH3) · 2024</h3><ul><li>3 Arena of Glory <small>· Welder Cam</small></li><li>4 Eviscerator&#x27;s Insight <small>· Golgari Altar Tron</small></li><li>4 Malevolent Rumble <small>· Golgari Altar Tron</small></li><li>1 Strix Serenade <small>· Cutter Affinity</small></li><li>4 Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar <small>· Cutter Affinity, Oswald Affinity</small></li><li>1 White Orchid Phantom <small>· Cloud</small></li></ul></div><div class="gset"><h3>Assassin&#x27;s Creed (ACR) · 2024</h3><ul><li>4 Fiery Islet <small>· Izzet Affinity, Cutter Affinity</small></li></ul></div><div class="gset"><h3>Bloomburrow Commander (BLC) · 2024</h3><ul><li>2 Teferi, Time Raveler <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Foundations (FDN) · 2024</h3><ul><li>2 Pilfer <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Aetherdrift (DFT) · 2025</h3><ul><li>1 Pactdoll Terror <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Tarkir: Dragonstorm (TDM) · 2025</h3><ul><li>2 Cori-Steel Cutter <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Final Fantasy (FIN) · 2025</h3><ul><li>1 Restoration Magic <small>· Cloud</small></li><li>2 Vivi Ornitier <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Edge of Eternities (EOE) · 2025</h3><ul><li>1 Seam Rip <small>· Cloud</small></li><li>4 Weapons Manufacturing <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Avatar: The Last Airbender (TLA) · 2025</h3><ul><li>1 Abandoned Air Temple <small>· Cloud</small></li></ul></div><div class="gset"><h3>Avatar: The Last Airbender Eternal (TLE) · 2025</h3><ul><li>1 Shattering Spree <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Teenage Mutant Ninja Turtles (TMT) · 2026</h3><ul><li>1 Sewer-veillance Cam <small>· Welder Cam</small></li></ul></div><div class="gset"><h3>Secrets of Strixhaven Promos (PSOS) · 2026</h3><ul><li>1 Erode <small>· Cloud</small></li></ul></div><div class="gset"><h3>Secrets of Strixhaven Mystical Archive (SOA) · 2026</h3><ul><li>1 Abrade <small>· Welder Cam</small></li><li>3 Flusterstorm <small>· Welder Cam</small></li><li>2 Preordain <small>· Izzet Affinity</small></li><li>3 Prismatic Ending <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Marvel Super Heroes Commander (MSC) · 2026</h3><ul><li>1 Hatut Zeraze Strike Force <small>· Cloud</small></li></ul></div><div class="gset"><h3>Marvel Super Heroes (MSH) · 2026</h3><ul><li>1 The Mind Stone <small>· Cloud</small></li></ul></div><div class="gset"><h3>The Hobbit (HOB) · 2026</h3><ul><li>4 Giant&#x27;s Boulder <small>· Golgari Altar Tron</small></li></ul></div><div class="gset"><h3>Reality Fracture (FRA) · 2026</h3><ul><li>1 Samut, Tyrant of Naktamun <small>· Blue Farm</small></li></ul></div><div class="gset"><h3>Special Guests (SPG) · 2026</h3><ul><li>4 Consign to Memory <small>· Izzet Affinity, Cutter Affinity, Oswald Affinity</small></li><li>1 Necrodominance <small>· Blue Farm</small></li></ul></div><div class="gset"><h3>Stardates (SDS) · 2026</h3><ul><li>1 Minamo, School at Water&#x27;s Edge <small>· Oswald Affinity</small></li></ul></div><div class="gset"><h3>Spotlight Series (PSPL) · 2027</h3><ul><li>2 Harbinger of the Seas <small>· Cutter Affinity</small></li></ul></div><div class="gset"><h3>Sem versão borderless foil</h3><ul><li>1 Aether Spellbomb (MMA) <small>· Cutter Affinity</small></li><li>4 Anthropological Mission (TRK) <small>· Cutter Affinity, Oswald Affinity</small></li><li>4 Boomerang Basics (TLA) <small>· Cutter Affinity, Welder Cam</small></li><li>3 Claws of Gix (TSB) <small>· Izzet Affinity</small></li><li>2 Disruptor Flute (MH3) <small>· Izzet Affinity, Oswald Affinity, Welder Cam</small></li><li>4 Engineered Explosives (TRK) <small>· Izzet Affinity, Cutter Affinity</small></li><li>1 Glimmer Lens (ONC) <small>· Cloud</small></li><li>1 Grinding Station (5DN) <small>· Oswald Affinity</small></li><li>1 Haywire Mite (PLST) <small>· Oswald Affinity, Welder Cam</small></li><li>4 Kappa Cannoneer (FDC) <small>· Izzet Affinity, Welder Cam</small></li><li>2 Lion&#x27;s Eye Diamond (MIR) <small>· Welder Cam</small></li><li>1 Lost in the Maze (MKM) <small>· Welder Cam</small></li><li>3 Melded Moxite (EOE) <small>· Welder Cam</small></li><li>4 Metallic Rebuke (2XM) <small>· Izzet Affinity, Cutter Affinity, Oswald Affinity</small></li><li>3 Oswald Fiddlebender (PAFR) <small>· Oswald Affinity</small></li><li>4 Pinnacle Emissary (PEOE) <small>· Izzet Affinity</small></li><li>3 Portable Hole (AFR) <small>· Oswald Affinity</small></li><li>2 Pyroclasm (DSK) <small>· Cutter Affinity</small></li><li>1 Salvage Titan (2XM) <small>· Izzet Affinity</small></li><li>1 Sink into Stupor // Soporific Springs (MH3) <small>· Cutter Affinity</small></li><li>1 Test of Talents (STX) <small>· Oswald Affinity</small></li><li>4 Tormod&#x27;s Crypt (M21) <small>· Izzet Affinity, Cutter Affinity, Oswald Affinity, Welder Cam</small></li><li>1 Torpor Orb (MB2) <small>· Welder Cam</small></li><li>1 Vexing Bauble (MH3) <small>· Oswald Affinity</small></li><li>2 Welding Jar (2XM) <small>· Izzet Affinity</small></li><li>1 Whipflare (NPH) <small>· Izzet Affinity</small></li></ul></div><div class="gset"><h3>Sem versão borderless nonfoil</h3><ul><li>1 Battered Golem (5DN) <small>· Cloud</small></li><li>1 Blasting Station (PLST) <small>· Cloud</small></li><li>1 Call a Surprise Witness (MKM) <small>· Cloud</small></li><li>1 Chromatic Star (TSR) <small>· Cloud</small></li><li>1 Clock of Omens (5DN) <small>· Cloud</small></li><li>1 Extraction Specialist (SNC) <small>· Cloud</small></li><li>1 Gingerbrute (WOE) <small>· Cloud</small></li><li>1 Grinding Station (5DN) <small>· Cloud</small></li><li>1 Inspiring Statuary (FIC) <small>· Cloud</small></li><li>1 Leonin Relic-Warder (MBS) <small>· Cloud</small></li><li>1 Masterwork of Ingenuity (PIP) <small>· Cloud</small></li><li>1 Metalworker (UDS) <small>· Cloud</small></li><li>1 Nurturing Pixie (OTJ) <small>· Cloud</small></li><li>1 Phyrexian Walker (PLST) <small>· Cloud</small></li><li>1 Recommission (BRO) <small>· Cloud</small></li><li>1 Remote Farm (MMQ) <small>· Cloud</small></li><li>1 Ruins of Trokair (5ED) <small>· Cloud</small></li><li>1 Shield Sphere (ALL) <small>· Cloud</small></li><li>1 Skateboard (TMT) <small>· Cloud</small></li><li>1 Touch the Spirit Realm (PLST) <small>· Cloud</small></li></ul></div><details><summary>ver em texto</summary><pre class="wlt" id="cg-antiga">Fourth Edition Foreign Black Border (4BB) · 1995
+1 Animate Dead
+4 Birds of Paradise
+1 Swords to Plowshares
+1 Triskelion
+4 Wild Growth
+
+Fourth Edition (4ED) · 1995
+5 Swords to Plowshares
+
+Ice Age (ICE) · 1995
+2 Hydroblast
+2 Pyroclasm
+
+Alliances (ALL) · 1996
+2 Elvish Spirit Guide
+1 Phyrexian Devourer
+1 Shield Sphere
+
+Mirage (MIR) · 1996
+1 Enlightened Tutor
+3 Wall of Roots
+
+Visions (VIS) · 1997
+1 Uktabi Orangutan
+1 Undiscovered Paradise
+
+Fifth Edition (5ED) · 1997
+4 City of Brass
+
+Weatherlight (WTH) · 1997
+2 Abeyance
+1 Aura of Silence
+1 Gaea&#x27;s Blessing
+4 Gemstone Mine
+
+Tempest (TMP) · 1997
+2 Eladamri&#x27;s Vineyard
+3 Reflecting Pool
+
+Stronghold (STH) · 1998
+4 Hermit Druid
+1 Sacred Ground
+2 Volrath&#x27;s Shapeshifter
+
+Urza&#x27;s Saga (USG) · 1998
+2 Argothian Enchantress
+1 Exploration
+1 Monk Realist
+
+Urza&#x27;s Legacy (ULG) · 1999
+1 Ghitu Slinger
+1 Karmic Guide
+1 Palinchron
+4 Unearth
+
+Urza&#x27;s Destiny (UDS) · 1999
+1 Opalescence
+3 Replenish
+
+Mercadian Masques (MMQ) · 1999
+1 Squee, Goblin Nabob
+
+Nemesis (NEM) · 2000
+2 Parallax Wave
+4 Seal of Cleansing
+
+Invasion (INV) · 2000
+4 Sterling Grove
+2 Tsabo&#x27;s Web
+
+Planeshift (PLS) · 2001
+2 Meddling Mage
+1 Orim&#x27;s Chant
+1 Treva&#x27;s Ruins
+
+Seventh Edition (7ED) · 2001
+3 Brushland
+
+Apocalypse (APC) · 2001
+4 Llanowar Wastes
+4 Yavimaya Coast
+
+Odyssey (ODY) · 2001
+1 Auramancer
+1 Karmic Justice
+1 Skycloud Expanse
+
+Judgment (JUD) · 2002
+1 Battlefield Scrounger
+4 Cabal Therapy
+1 Krosan Reclamation
+2 Ray of Revelation
+2 Solitary Confinement
+
+Onslaught (ONS) · 2002
+1 Enchantress&#x27;s Presence
+1 Exalted Angel
+
+Legions (LGN) · 2003
+1 Akroma, Angel of Wrath
+
+Scourge (SCG) · 2003
+2 Xantid Swarm
+
+Time Spiral Timeshifted (TSB) · 2006
+2 Tormod&#x27;s Crypt
+
+Scars of Mirrodin (SOM) · 2010
+3 Golem Foundry
+
+Eternal Masters (EMA) · 2016
+1 Unexpectedly Absent
+
+Kaladesh Inventions (MPS) · 2016
+4 Lotus Petal
+
+Modern Masters 2017 (MM3) · 2017
+2 Ancient Grudge
+
+Masters 25 (A25) · 2018
+1 Haunted Fengraf
+2 Nihil Spellbomb
+
+Dominaria (DOM) · 2018
+4 Mox Amber
+
+Core Set 2021 Promos (PM21) · 2020
+1 Containment Priest
+
+Double Masters (2XM) · 2020
+1 Ethersworn Canonist
+2 Ichor Wellspring
+4 Myr Retriever
+1 Path to Exile
+4 Urza&#x27;s Mine
+4 Urza&#x27;s Power Plant
+4 Urza&#x27;s Tower
+
+Time Spiral Remastered (TSR) · 2021
+1 Mana Tithe
+
+Strixhaven Mystical Archive (STA) · 2021
+4 Weather the Storm
+
+Love Your LGS 2021 (PLG21) · 2021
+1 Aven Mindcensor
+
+Innistrad: Midnight Hunt (MID) · 2021
+1 Field of Ruin
+
+Innistrad: Crimson Vow (VOW) · 2021
+1 Blood Fountain
+3 Bramble Wurm
+
+Kamigawa: Neon Dynasty Promos (PNEO) · 2022
+1 Otawara, Soaring City
+
+Commander Legends: Battle for Baldur&#x27;s Gate (CLB) · 2022
+1 Archivist of Oghma
+2 Breath Weapon
+
+Double Masters 2022 (2X2) · 2022
+1 Flickerwisp
+2 Force of Negation
+
+Dominaria United (DMU) · 2022
+1 Anointed Peacekeeper
+2 Shivan Reef
+
+The Brothers&#x27; War (BRO) · 2022
+1 Energy Refractor
+
+Regional Championship Qualifiers 2023 (PR23) · 2023
+1 Mystical Dispute
+
+Dominaria Remastered (DMR) · 2023
+1 Damping Sphere
+1 Helm of Awakening
+1 Slippery Karst
+
+Phyrexia: All Will Be One (ONE) · 2023
+2 Myr Kinsmith
+
+Phyrexia: All Will Be One Promos (PONE) · 2023
+1 Mirrex
+
+Secret Lair Promo (SLP) · 2023
+1 Sunpearl Kirin
+2 Unholy Heat
+
+The Lord of the Rings: Tales of Middle-earth (LTR) · 2023
+2 Flame of Anor
+1 Reprieve
+
+Commander Masters (CMM) · 2023
+1 Fellwar Stone
+
+Wilds of Eldraine (WOE) · 2023
+4 Candy Trail
+2 Prophetic Prism
+
+Wilds of Eldraine: Enchanting Tales (WOT) · 2023
+1 Smothering Tithe
+
+The Lost Caverns of Ixalan Commander (LCC) · 2023
+4 Expedition Map
+
+Secret Lair Drop (SLD) · 2023
+3 Ashnod&#x27;s Altar
+2 Blood Moon
+1 Eiganjo Castle
+3 Galvanic Blast
+3 Moment&#x27;s Peace
+1 Pyrite Spellbomb
+2 Seat of the Synod
+1 Shadowspear
+1 Soul-Guide Lantern
+1 Swan Song
+1 Temporal Trespass
+
+Murders at Karlov Manor (MKM) · 2024
+1 Meticulous Archive
+
+Murders at Karlov Manor Promos (PMKM) · 2024
+1 Thundering Falls
+
+Outlaws of Thunder Junction (OTJ) · 2024
+1 Aven Interrupter
+2 Conduit Pylons
+4 Spirebluff Canal
+
+Modern Horizons 3 Commander (M3C) · 2024
+1 Talon Gates of Madara
+
+Modern Horizons 3 (MH3) · 2024
+3 Arena of Glory
+4 Eviscerator&#x27;s Insight
+4 Malevolent Rumble
+1 Strix Serenade
+4 Tamiyo, Inquisitive Student // Tamiyo, Seasoned Scholar
+1 White Orchid Phantom
+
+Assassin&#x27;s Creed (ACR) · 2024
+4 Fiery Islet
+
+Bloomburrow Commander (BLC) · 2024
+2 Teferi, Time Raveler
+
+Foundations (FDN) · 2024
+2 Pilfer
+
+Aetherdrift (DFT) · 2025
+1 Pactdoll Terror
+
+Tarkir: Dragonstorm (TDM) · 2025
+2 Cori-Steel Cutter
+
+Final Fantasy (FIN) · 2025
+1 Restoration Magic
+2 Vivi Ornitier
+
+Edge of Eternities (EOE) · 2025
+1 Seam Rip
+4 Weapons Manufacturing
+
+Avatar: The Last Airbender (TLA) · 2025
+1 Abandoned Air Temple
+
+Avatar: The Last Airbender Eternal (TLE) · 2025
+1 Shattering Spree
+
+Teenage Mutant Ninja Turtles (TMT) · 2026
+1 Sewer-veillance Cam
+
+Secrets of Strixhaven Promos (PSOS) · 2026
+1 Erode
+
+Secrets of Strixhaven Mystical Archive (SOA) · 2026
+1 Abrade
+3 Flusterstorm
+2 Preordain
+3 Prismatic Ending
+
+Marvel Super Heroes Commander (MSC) · 2026
+1 Hatut Zeraze Strike Force
+
+Marvel Super Heroes (MSH) · 2026
+1 The Mind Stone
+
+The Hobbit (HOB) · 2026
+4 Giant&#x27;s Boulder
+
+Reality Fracture (FRA) · 2026
+1 Samut, Tyrant of Naktamun
+
+Special Guests (SPG) · 2026
+4 Consign to Memory
+1 Necrodominance
+
+Stardates (SDS) · 2026
+1 Minamo, School at Water&#x27;s Edge
+
+Spotlight Series (PSPL) · 2027
+2 Harbinger of the Seas
+
+Sem versão borderless foil
+1 Aether Spellbomb (MMA)
+4 Anthropological Mission (TRK)
+4 Boomerang Basics (TLA)
+3 Claws of Gix (TSB)
+2 Disruptor Flute (MH3)
+4 Engineered Explosives (TRK)
+1 Glimmer Lens (ONC)
+1 Grinding Station (5DN)
+1 Haywire Mite (PLST)
+4 Kappa Cannoneer (FDC)
+2 Lion&#x27;s Eye Diamond (MIR)
+1 Lost in the Maze (MKM)
+3 Melded Moxite (EOE)
+4 Metallic Rebuke (2XM)
+3 Oswald Fiddlebender (PAFR)
+4 Pinnacle Emissary (PEOE)
+3 Portable Hole (AFR)
+2 Pyroclasm (DSK)
+1 Salvage Titan (2XM)
+1 Sink into Stupor // Soporific Springs (MH3)
+1 Test of Talents (STX)
+4 Tormod&#x27;s Crypt (M21)
+1 Torpor Orb (MB2)
+1 Vexing Bauble (MH3)
+2 Welding Jar (2XM)
+1 Whipflare (NPH)
+
+Sem versão borderless nonfoil
+1 Battered Golem (5DN)
+1 Blasting Station (PLST)
+1 Call a Surprise Witness (MKM)
+1 Chromatic Star (TSR)
+1 Clock of Omens (5DN)
+1 Extraction Specialist (SNC)
+1 Gingerbrute (WOE)
+1 Grinding Station (5DN)
+1 Inspiring Statuary (FIC)
+1 Leonin Relic-Warder (MBS)
+1 Masterwork of Ingenuity (PIP)
+1 Metalworker (UDS)
+1 Nurturing Pixie (OTJ)
+1 Phyrexian Walker (PLST)
+1 Recommission (BRO)
+1 Remote Farm (MMQ)
+1 Ruins of Trokair (5ED)
+1 Shield Sphere (ALL)
+1 Skateboard (TMT)
+1 Touch the Spirit Realm (PLST)
+</pre></details></div></section></div></main><footer class="pgft"><div class="pghin">A edição de cada carta na lista geral é a da regra do formato do deck (borderless foil; no cEDH borderless nonfoil; no Premodern a edição portuguesa mais antiga, de moldura antiga). Os decks rotativos do mesmo grupo partilham as cartas: uma carta que falte a dois deles conta uma vez. Sem terras básicas.</div></footer></div></div><script>
+document.addEventListener('click', function(ev){
+  var b = ev.target.closest && ev.target.closest('button[data-copiar]');
+  if (!b) return;
+  var pre = document.getElementById(b.getAttribute('data-copiar'));
+  if (!pre) return;
+  function feito(t){ var o = b.textContent; b.textContent = t;
+    setTimeout(function(){ b.textContent = o; }, 2000); }
+  function seleciona(){ var d = pre.closest('details'); if (d) d.open = true;
+    var r = document.createRange(); r.selectNodeContents(pre);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+    var ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+    feito(ok ? 'Copiada ✓' : 'Selecionada: copia à mão'); }
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(pre.textContent).then(function(){ feito('Copiada ✓'); },
+                                                       seleciona);
+  } else { seleciona(); }
+});
+
+document.addEventListener('click', function(ev){
+  var b = ev.target.closest && ev.target.closest('button[data-ordem]');
+  if (!b) return;
+  var o = b.getAttribute('data-ordem');
+  document.querySelectorAll('[data-lista-ordem]').forEach(function(d){
+    d.hidden = d.getAttribute('data-lista-ordem') !== o; });
+  document.querySelectorAll('button[data-ordem]').forEach(function(x){
+    x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+});
+</script><script>
+(function(){
+  var b = document.body, side = document.getElementById('side'),
+      bt = document.getElementById('menub'), veu = document.getElementById('veu');
+  function fecha(){ if(!b||!b.classList) return; b.classList.remove('menu-on');
+    if(bt&&bt.setAttribute) bt.setAttribute('aria-expanded','false'); }
+  function abre(){ if(!b||!b.classList) return; b.classList.add('menu-on');
+    if(bt&&bt.setAttribute) bt.setAttribute('aria-expanded','true');
+    if(side&&side.focus) try{ side.focus(); }catch(e){} }
+  if(bt&&bt.addEventListener) bt.addEventListener('click', function(){
+    (b.classList && b.classList.contains('menu-on')) ? fecha() : abre(); });
+  if(veu&&veu.addEventListener) veu.addEventListener('click', fecha);
+  if(document.addEventListener) document.addEventListener('keydown', function(e){
+    if(e && e.key === 'Escape') fecha(); });
+  /* Um toque num link do menu fecha o painel — senão, no telemóvel, ele ficava
+     por cima da página a que acabou de chegar. */
+  var links = document.querySelectorAll ? document.querySelectorAll('.sidenav a') : [];
+  for (var i = 0; i < links.length; i++) {
+    if (links[i].addEventListener) links[i].addEventListener('click', fecha);
+  }
+  /* A sub-vista activa: o `#comprar` da barra lateral acende quando a Deckboxes
+     está nessa aba. Sem isto, os itens da última secção apontavam todos para a
+     página em que ele já está, sem dizer qual estava aberta. */
+  function marcaHash(){
+    var h = '';
+    try { h = (location.hash || '').replace('#',''); } catch(e){}
+    var subs = document.querySelectorAll ? document.querySelectorAll('.sli.sub') : [];
+    for (var i = 0; i < subs.length; i++) {
+      var s = subs[i];
+      if (!s.classList || !s.dataset) continue;
+      s.classList.toggle('cur', !!h && s.dataset.ancora === h);
+    }
+  }
+  if (window.addEventListener) window.addEventListener('hashchange', marcaHash);
+  marcaHash();
+  window.marcaSubVista = marcaHash;
+})();
+</script></body></html>
