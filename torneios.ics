@@ -76,16 +76,15 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:bg5fjhs514bqn0lfkrij91104k@mtg.baverone.com
+UID:vfi4qppomv9880hfnvts2dsi50@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:LPP Etapa - End Turn
-LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
- 30-679 Avintes\, Vila Nova de Gaia
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+SUMMARY:Road to Nationals Premodern - GG Lounge
+LOCATION:GG Lounge\, Rua de São Pedro 52\, Cave B\, 3500-696 Viseu
+DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
+ .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
+ 48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:n2mna78g9uvjh1nli960m632dg@mtg.baverone.com
@@ -100,15 +99,16 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:vfi4qppomv9880hfnvts2dsi50@mtg.baverone.com
+UID:bg5fjhs514bqn0lfkrij91104k@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Road to Nationals Premodern - GG Lounge
-LOCATION:GG Lounge\, Rua de São Pedro 52\, Cave B\, 3500-696 Viseu
-DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
- .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
- 48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+SUMMARY:LPP Etapa - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:u48t3tr84njour4hunaipacjpg@mtg.baverone.com
@@ -369,17 +369,6 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:bf8umgk28rqn00hvj0mjlp47eg@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270717
-DTEND;VALUE=DATE:20270718
-SUMMARY:LPP Etapa - Conflux Games
-LOCATION:Conflux Games\, Av. Carolina Michaëlis 4\, 2795-047 Linda-a-Velha
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:kr3h20h6j3b49t5dsv663ahah8@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270717
@@ -392,12 +381,12 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
+UID:bf8umgk28rqn00hvj0mjlp47eg@mtg.baverone.com
 DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
-SUMMARY:LPP Etapa - Taberna Topdeck
-LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:LPP Etapa - Conflux Games
+LOCATION:Conflux Games\, Av. Carolina Michaëlis 4\, 2795-047 Linda-a-Velha
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
@@ -410,6 +399,17 @@ DTEND;VALUE=DATE:20270725
 SUMMARY:LPP Etapa - Versus Gamecenter
 LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
  800-142 Lisboa
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:LPP Etapa - Taberna Topdeck
+LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
