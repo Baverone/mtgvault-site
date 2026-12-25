@@ -76,6 +76,18 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:n2mna78g9uvjh1nli960m632dg@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:LPP Etapa - Critical Hit Gamecenter
+LOCATION:Critical Hit Gamecenter\, Rua Casal da Serra 11A\, 2635-112 Rio de
+  Mouro
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:bg5fjhs514bqn0lfkrij91104k@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -99,24 +111,24 @@ DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:n2mna78g9uvjh1nli960m632dg@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:LPP Etapa - Critical Hit Gamecenter
-LOCATION:Critical Hit Gamecenter\, Rua Casal da Serra 11A\, 2635-112 Rio de
-  Mouro
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:u48t3tr84njour4hunaipacjpg@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:Final Nacional cEDH PT - Mercadia Games
 LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:5p9vaslklffjds04231mro8fdo@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:cEDH Invitational - Ventura Games
+LOCATION:Ventura Games\, Av. Alfredo da Silva 13\, r/c Loja\, 2830-302 Barr
+ eiro
 DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
  le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
  06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
@@ -253,6 +265,18 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:3avn9vj3t0u5h3ck7l6218kq7g@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270307T093000
+DTEND;TZID=Europe/Lisbon:20270307T143000
+SUMMARY:cEDH Invitational - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:scnhn811ipc97okhqleqnkplis@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;TZID=Europe/Lisbon:20270307T093000
@@ -262,6 +286,17 @@ LOCATION:Arena Porto\, R. de Santa Catarina 801\, 4000-454 Porto\, Portugal
 DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  e.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df00
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:gis2hgl4jstbqtf1d3u402i7b0@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:cEDH Invitational - Mercadia Games
+LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:g0e5h77tln5a21j14chcqjim8k@mtg.baverone.com
@@ -310,6 +345,18 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:c60egs3bhta18up6cq4anl1p3c@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:cEDH Invitational - Weatherlight Games
+LOCATION:Weatherlight Games\, Rua Frei José Maria Évora 2\, 7005-459 Évo
+ ra
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:au3a6eqcldu0jfic7m5gdurfvs@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270424
@@ -345,6 +392,18 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:lkrij9vsfh5fsf57gd7rh3h19o@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:cEDH Invitational - Templars Arena
+LOCATION:Templars Arena\, Rua Prof. João Batista Machado 30\, Bloco D\, Lo
+ ja AB\, 2635-631 Rio de Mouro
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:aj8e66nh13mrfh0h3era21tbcg@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270522
@@ -355,6 +414,30 @@ LOCATION:Templars Arena\, Rua Prof. João Batista Machado 30\, Bloco D\, Lo
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:efqtn3is4sioq6gn5fsr06h4jg@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;TZID=Europe/Lisbon:20270606T090000
+DTEND;TZID=Europe/Lisbon:20270606T140000
+SUMMARY:cEDH Invitational - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:i9qrnutpgj5hb1603aprulrpig@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:cEDH Invitational - Ventura Games
+LOCATION:Ventura Games\, Av. Alfredo da Silva 13\, r/c Loja\, 2830-302 Barr
+ eiro
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:udhfc0uijnm8gds7hn7bhhfhuo@mtg.baverone.com
@@ -392,17 +475,6 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
-SUMMARY:LPP Etapa - Taberna Topdeck
-LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:42st5pqvr39uitmnke8kblldvo@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270724
@@ -410,6 +482,17 @@ DTEND;VALUE=DATE:20270725
 SUMMARY:LPP Etapa - Versus Gamecenter
 LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
  800-142 Lisboa
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:LPP Etapa - Taberna Topdeck
+LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
@@ -425,6 +508,18 @@ LOCATION:Mulligan Portimão\, Rua José Guerreiro de Matos\, 8500-483 Porti
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:l8bmju99so5nq2tg5vrcb7v1rs@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:cEDH Invitational - Weatherlight Games
+LOCATION:Weatherlight Games\, Rua Frei José Maria Évora 2\, 7005-459 Évo
+ ra
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:88vmdfueq9uapt3rjre3rpopnk@mtg.baverone.com
@@ -450,6 +545,17 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:o04phc3rq1qkdkcjt1bn09p7jc@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:cEDH Invitational - Mercadia Games
+LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:o3jqmoc6fdg66rvekme8refrn0@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20271002
@@ -462,6 +568,17 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:hnfu53pe0ig75h6ti43n6v941g@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:LPP Etapa - Mercadia Games
+LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:19ejpvvhh62a2qbjckoiksont0@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20271016
@@ -469,17 +586,6 @@ DTEND;VALUE=DATE:20271017
 SUMMARY:LPP Etapa - Gecko
 LOCATION:Gecko Gamestore\, R. Dom António Valente da Fonseca\, 5000-539 Vi
  la Real
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:hnfu53pe0ig75h6ti43n6v941g@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20271016
-DTEND;VALUE=DATE:20271017
-SUMMARY:LPP Etapa - Mercadia Games
-LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
