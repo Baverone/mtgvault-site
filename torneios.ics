@@ -88,17 +88,6 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:vfi4qppomv9880hfnvts2dsi50@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270123
-DTEND;VALUE=DATE:20270124
-SUMMARY:Road to Nationals Premodern - GG Lounge
-LOCATION:GG Lounge\, Rua de São Pedro 52\, Cave B\, 3500-696 Viseu
-DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
- .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
- 48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:n2mna78g9uvjh1nli960m632dg@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -109,6 +98,17 @@ LOCATION:Critical Hit Gamecenter\, Rua Casal da Serra 11A\, 2635-112 Rio de
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:vfi4qppomv9880hfnvts2dsi50@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Road to Nationals Premodern - GG Lounge
+LOCATION:GG Lounge\, Rua de São Pedro 52\, Cave B\, 3500-696 Viseu
+DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
+ .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
+ 48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:u48t3tr84njour4hunaipacjpg@mtg.baverone.com
@@ -288,6 +288,17 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:gis2hgl4jstbqtf1d3u402i7b0@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:cEDH Invitational - Mercadia Games
+LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:g0e5h77tln5a21j14chcqjim8k@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270313
@@ -298,17 +309,6 @@ LOCATION:Vulcana\, Rua da Carpintaria 16\, 9600-570 Ribeira Grande\, Açore
 DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:gis2hgl4jstbqtf1d3u402i7b0@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:cEDH Invitational - Mercadia Games
-LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
-DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
- le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
- 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:qhcv7mpd8f57jcs3mlqlvbea4s@mtg.baverone.com
@@ -475,17 +475,6 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
-SUMMARY:LPP Etapa - Taberna Topdeck
-LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:42st5pqvr39uitmnke8kblldvo@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270724
@@ -493,6 +482,17 @@ DTEND;VALUE=DATE:20270725
 SUMMARY:LPP Etapa - Versus Gamecenter
 LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
  800-142 Lisboa
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:LPP Etapa - Taberna Topdeck
+LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
