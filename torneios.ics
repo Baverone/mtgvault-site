@@ -288,17 +288,6 @@ DESCRIPTION:RCQ\nFonte: calendário «Torneios MTG» https://calendar.googl
  6c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:gis2hgl4jstbqtf1d3u402i7b0@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270313
-DTEND;VALUE=DATE:20270314
-SUMMARY:cEDH Invitational - Mercadia Games
-LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
-DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
- le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
- 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:g0e5h77tln5a21j14chcqjim8k@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270313
@@ -309,6 +298,17 @@ LOCATION:Vulcana\, Rua da Carpintaria 16\, 9600-570 Ribeira Grande\, Açore
 DESCRIPTION:Premodern\nFonte: calendário «Torneios MTG» https://calendar
  .google.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a
  48df006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:gis2hgl4jstbqtf1d3u402i7b0@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:cEDH Invitational - Mercadia Games
+LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:qhcv7mpd8f57jcs3mlqlvbea4s@mtg.baverone.com
@@ -510,18 +510,6 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:l8bmju99so5nq2tg5vrcb7v1rs@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270904
-DTEND;VALUE=DATE:20270905
-SUMMARY:cEDH Invitational - Weatherlight Games
-LOCATION:Weatherlight Games\, Rua Frei José Maria Évora 2\, 7005-459 Évo
- ra
-DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
- le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
- 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:88vmdfueq9uapt3rjre3rpopnk@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270904
@@ -534,24 +522,24 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:l8bmju99so5nq2tg5vrcb7v1rs@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:cEDH Invitational - Weatherlight Games
+LOCATION:Weatherlight Games\, Rua Frei José Maria Évora 2\, 7005-459 Évo
+ ra
+DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
+ le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
+ 06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:04hqhahu17l33f853c2djseo30@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:LPP Etapa - Nexus Point
 LOCATION:Nexus Point\, R. da Paz 6 Lj A\, 2735-480 Agualva-Cacém
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:o3jqmoc6fdg66rvekme8refrn0@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20271002
-DTEND;VALUE=DATE:20271003
-SUMMARY:LPP Etapa - Drawstep
-LOCATION:Drawstep\, Rua da Fundação Calouste Gulbenkian 91\, 4710-394 Bra
- ga
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
@@ -568,13 +556,13 @@ DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
  06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:19ejpvvhh62a2qbjckoiksont0@mtg.baverone.com
+UID:o3jqmoc6fdg66rvekme8refrn0@mtg.baverone.com
 DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20271016
-DTEND;VALUE=DATE:20271017
-SUMMARY:LPP Etapa - Gecko
-LOCATION:Gecko Gamestore\, R. Dom António Valente da Fonseca\, 5000-539 Vi
- la Real
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+SUMMARY:LPP Etapa - Drawstep
+LOCATION:Drawstep\, Rua da Fundação Calouste Gulbenkian 91\, 4710-394 Bra
+ ga
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
@@ -586,6 +574,18 @@ DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
 SUMMARY:LPP Etapa - Mercadia Games
 LOCATION:Mercadia Games\, Rua Cláudio Nunes 17A\, 1500-174 Lisboa
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:19ejpvvhh62a2qbjckoiksont0@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:LPP Etapa - Gecko
+LOCATION:Gecko Gamestore\, R. Dom António Valente da Fonseca\, 5000-539 Vi
+ la Real
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
