@@ -122,18 +122,6 @@ DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
  06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:0hjipg9fkeda3th5o2328i7ql4@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:LPP Etapa - Versus Gamecenter
-LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
- 800-142 Lisboa
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:5p9vaslklffjds04231mro8fdo@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270206
@@ -144,6 +132,18 @@ LOCATION:Ventura Games\, Av. Alfredo da Silva 13\, r/c Loja\, 2830-302 Barr
 DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
  le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
  06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:0hjipg9fkeda3th5o2328i7ql4@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:LPP Etapa - Versus Gamecenter
+LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
+ 800-142 Lisboa
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:vhhm85k3k76sspflhaekeu74vs@mtg.baverone.com
@@ -475,6 +475,17 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
+UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:LPP Etapa - Taberna Topdeck
+LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
 UID:42st5pqvr39uitmnke8kblldvo@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270724
@@ -482,17 +493,6 @@ DTEND;VALUE=DATE:20270725
 SUMMARY:LPP Etapa - Versus Gamecenter
 LOCATION:Versus Gamecenter\, Rua Conselheiro Lopo Vaz\, Lote C\, Loja A\, 1
  800-142 Lisboa
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
-UID:hjea0f277d57q23g70pd4l5lag@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270724
-DTEND;VALUE=DATE:20270725
-SUMMARY:LPP Etapa - Taberna Topdeck
-LOCATION:Taberna Topdeck\, Rua do Brasil 98\, 3030-775 Coimbra
 DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
@@ -510,18 +510,6 @@ DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
  f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
-UID:88vmdfueq9uapt3rjre3rpopnk@mtg.baverone.com
-DTSTAMP:20261115T000000Z
-DTSTART;VALUE=DATE:20270904
-DTEND;VALUE=DATE:20270905
-SUMMARY:LPP 1º Qualificador - End Turn
-LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
- 30-679 Avintes\, Vila Nova de Gaia
-DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
- ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
- f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
-END:VEVENT
-BEGIN:VEVENT
 UID:l8bmju99so5nq2tg5vrcb7v1rs@mtg.baverone.com
 DTSTAMP:20261115T000000Z
 DTSTART;VALUE=DATE:20270904
@@ -532,6 +520,18 @@ LOCATION:Weatherlight Games\, Rua Frei José Maria Évora 2\, 7005-459 Évo
 DESCRIPTION:cEDH\nFonte: calendário «Torneios MTG» https://calendar.goog
  le.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48df0
  06c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
+END:VEVENT
+BEGIN:VEVENT
+UID:88vmdfueq9uapt3rjre3rpopnk@mtg.baverone.com
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:LPP 1º Qualificador - End Turn
+LOCATION:End Turn\, Rua G\, n.º 49\, Urbanização dos Pinhais Bastos\, 44
+ 30-679 Avintes\, Vila Nova de Gaia
+DESCRIPTION:Pauper\nFonte: calendário «Torneios MTG» https://calendar.go
+ ogle.com/calendar/u/0/embed?src=c1716b898c2fef32e8e52f3fdd25043448c3c0a48d
+ f006c81d767d0d50a78b85@group.calendar.google.com&ctz=Europe/Lisbon
 END:VEVENT
 BEGIN:VEVENT
 UID:04hqhahu17l33f853c2djseo30@mtg.baverone.com
